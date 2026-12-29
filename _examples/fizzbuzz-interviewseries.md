@@ -5,7 +5,7 @@ layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
 notebook: "https://examples.scribbler.live/FizzBuzz-InterviewSeries.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFizzBuzz-InterviewSeries.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFizzBuzz-InterviewSeries.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFizzBuzz-InterviewSeries.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "FizzBuzz-InterviewSeries.jsnb"

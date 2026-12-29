@@ -5,7 +5,7 @@ layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"
 notebook: "https://examples.scribbler.live/Scientific%20Computation/Monte-Carlo-Simulation.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FMonte-Carlo-Simulation.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FMonte-Carlo-Simulation.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FMonte-Carlo-Simulation.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Scientific Computation/Monte-Carlo-Simulation.jsnb"

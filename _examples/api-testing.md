@@ -5,7 +5,7 @@ layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
 notebook: "https://examples.scribbler.live/Advanced%20JavaScript/API-Testing.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FAPI-Testing.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FAPI-Testing.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FAPI-Testing.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Advanced JavaScript/API-Testing.jsnb"

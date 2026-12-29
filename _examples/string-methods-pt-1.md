@@ -5,7 +5,7 @@ layout: example
 category: "JavaScript basics"
 category_slug: "javascript-basics"
 notebook: "https://examples.scribbler.live/Basic%20JavaScript/String-Methods-Pt-1.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FString-Methods-Pt-1.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FString-Methods-Pt-1.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FString-Methods-Pt-1.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Basic JavaScript/String-Methods-Pt-1.jsnb"

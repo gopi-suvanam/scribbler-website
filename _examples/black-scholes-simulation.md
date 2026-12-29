@@ -5,7 +5,7 @@ layout: example
 category: "Finance"
 category_slug: "finance"
 notebook: "https://examples.scribbler.live/Finance/Black-Scholes-Simulation.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FBlack-Scholes-Simulation.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FBlack-Scholes-Simulation.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FBlack-Scholes-Simulation.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Finance/Black-Scholes-Simulation.jsnb"

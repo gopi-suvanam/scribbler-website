@@ -5,15 +5,15 @@ layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
 notebook: "https://examples.scribbler.live/Libraries-APIs/Ethereum-Metamask.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FLibraries-APIs%2FEthereum-Metamask.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FLibraries-APIs%2FEthereum-Metamask.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FLibraries-APIs%2FEthereum-Metamask.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Libraries-APIs/Ethereum-Metamask.jsnb"
 last_modified_at: 2026-03-25
 related:
 - image-libraries
-- leaflet-js-maps-example
 - ipfs-in-browser
+- parallel-js-examples
 headings: []
 crumbs:
 - name: Examples

@@ -2,6 +2,7 @@
 title: Online JavaScript notebook
 description: "A JavaScript notebook that runs in your browser: write code and notes in cells, run them one at a time, save to your browser and share with a link. No install, no signup."
 layout: page
+permalink: /javascript-notebook.html
 show_in_menu: false
 schema: SoftwareApplication
 schema_description: "Scribbler is an online JavaScript notebook. Code and document cells, run in place, saved in your browser or pushed to GitHub, shareable with a single link."
@@ -33,7 +34,7 @@ The [docs](/docs) cover each of these in detail, and [the 10-lesson course](/lea
 
 This is a real Scribbler notebook, running in an iframe. Press play on a cell, change a number, run it again.
 
-<iframe id="sandbox" title="Plotly example notebook" src="https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FPlotly-Example.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<iframe id="sandbox" title="Plotly example notebook" src="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FPlotly-Example.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
 
 <p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FPlotly-Example.jsnb">Open this notebook in the editor</a> or browse <a href="/examples/plotly-example/">the charting example</a>.</p>
 

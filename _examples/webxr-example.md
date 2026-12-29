@@ -1,24 +1,25 @@
 ---
 title: "WebXR in the Browser"
-description: "WebXR in the Browser: run it in the browser, camera permission is the only setup."
+description: "WebXR in the Browser: run this AI notebook in your browser, no server and no GPU cluster."
 layout: example
-category: "XR and image processing"
-category_slug: "xr-and-image-processing"
-notebook: "https://examples.scribbler.live/XR-ImageProcessing/WebXR-Example.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FXR-ImageProcessing%2FWebXR-Example.jsnb"
-open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FXR-ImageProcessing%2FWebXR-Example.jsnb"
+category: "AI and data science"
+category_slug: "ai-and-data-science"
+notebook: "https://examples.scribbler.live/AI-DataScience/WebXR-Example.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebXR-Example.jsnb"
+open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebXR-Example.jsnb"
 source_site: "examples.scribbler.live"
-source_path: "XR-ImageProcessing/WebXR-Example.jsnb"
+source_path: "AI-DataScience/WebXR-Example.jsnb"
 last_modified_at: 2026-03-25
 related:
 - ai-xr-examples
-- svg-vs-canvas
+- plotly-example
+- data-science
 headings: []
 crumbs:
 - name: Examples
   url: /examples/
-- name: "XR and image processing"
-  url: /examples/#xr-and-image-processing
+- name: "AI and data science"
+  url: /examples/#ai-and-data-science
 ---
 
-WebXR in the Browser: run it in the browser, camera permission is the only setup.
+WebXR in the Browser: run this AI notebook in your browser, no server and no GPU cluster.

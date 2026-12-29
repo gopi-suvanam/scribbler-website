@@ -289,10 +289,10 @@ def main():
         cat_slug = slugify(a["category_label"])
         same = sorted([x for x in by_cat[a["category_label"]] if x["slug"] != a["slug"]],
                       key=lambda x: x["title"].lower())
-        embed = ("https://app.scribbler.live/sandbox.html?jsnb=" +
-                 __import__("urllib.parse", fromlist=["quote"]).quote(a["raw_url"], safe=""))
+        embed = None  # set below from open_url; the app URL is the embed
         open_url = ("https://app.scribbler.live/?jsnb=" +
                     __import__("urllib.parse", fromlist=["quote"]).quote(a["raw_url"], safe=""))
+        embed = open_url
         heads = [re.sub(r"^\s*\d+[.)]\s*", "", h).strip() for h in a["headings"][1:7]]
         heads = [h for h in heads if len(h) > 3][:6]
         fm = ["---",

@@ -11,8 +11,9 @@ crumbs:
 
 Every example below is a real Scribbler notebook. Click one to read what it does, run it in the page, and open it in the editor to change the code. No install, no account.
 
-<h2 id="ai-and-data-science">AI and data science <span class="text-muted">(10)</span></h2>
+<h2 id="ai-and-data-science">AI and data science <span class="text-muted">(12)</span></h2>
 
+- [AI in XR: EmotiCam](/examples/ai-xr-examples/) &mdash; About the UI The UI is made up of two sections. The first section displays the camera feed.
 - [Charting with Plotly in JavaScript](/examples/plotly-example/) &mdash; Charting in Plotly: JavaScript Notebook This is a sample notebook to illustrate the use of plotly graphs using JavaScript.
 - [Data Science in the Browser](/examples/data-science/) &mdash; Data Science in the Browser: run this AI notebook in your browser, no server and no GPU cluster.
 - [Decision Trees in JavaScript](/examples/decision-trees/) &mdash; Decision Trees in JavaScript: run this AI notebook in your browser, no server and no GPU cluster.
@@ -23,6 +24,7 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Running LLMs in the Browser with WebLLM](/examples/webllm-experiments/) &mdash; Running LLMs in the Browser with WebLLM: run this AI notebook in your browser, no server and no GPU cluster.
 - [Text Summarization with Transformers.js](/examples/summarization-transformers/) &mdash; Text Summarization with Transformers.js: run this AI notebook in your browser, no server and no GPU cluster.
 - [Train a Model with Brain.js and Store It](/examples/decentralized-ml-model-storage/) &mdash; ML Model Using Brain.js This notebook explores building a machine learning model for digit recignition in the browser. The notebook can be used to store the model and also...
+- [WebXR in the Browser](/examples/webxr-example/) &mdash; WebXR in the Browser: run this AI notebook in your browser, no server and no GPU cluster.
 
 <h2 id="scientific-computing">Scientific computing <span class="text-muted">(30)</span></h2>
 
@@ -65,22 +67,19 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Financial Functions in JavaScript](/examples/financial-computations/) &mdash; Financial Computation JavaScript, with its flexibility and ease of use, is well-suited for performing financial calculations.
 - [Financial Risk Calculations](/examples/financial-risk-management/) &mdash; Financial Risk Management Calculations in JavaScript Implementing financial risk management tools in JavaScript
 
-<h2 id="libraries-and-apis">Libraries and APIs <span class="text-muted">(8)</span></h2>
+<h2 id="libraries-and-apis">Libraries and APIs <span class="text-muted">(7)</span></h2>
 
 - [Ethereum and MetaMask](/examples/ethereum-metamask/) &mdash; Accessing Ethereum Blockchain using Metamask This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///.
 - [Image Processing Libraries](/examples/image-libraries/) &mdash; JavaScript Libraries for Image Processing JavaScript ecosystem has a slew of powerful libraries for image processing in the browser.
-- [Interactive Maps with Leaflet.js](/examples/leaflet-js-maps-example/) &mdash; Interactive Maps in JavaScript with Leaflet.js Leaflet.js provides a powerful and flexible framework for creating interactive maps on the web.
 - [IPFS in the Browser](/examples/ipfs-in-browser/) &mdash; IPFS in Browser IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It provides...
 - [Parallel Computing with Parallel.js](/examples/parallel-js-examples/) &mdash; Parallel Computing with Parallel.js: run it in the browser and swap in your own inputs.
 - [Particle Effects with particles.js](/examples/particle-js/) &mdash; Particle Effects with particles.js: run it in the browser and swap in your own inputs.
 - [Web Audio API](/examples/web-audio-api/) &mdash; For Interactive Sound Applications in JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in...
 - [WebTorrent in the Browser](/examples/webtorrent-example/) &mdash; WebTorrent Example This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e.
 
-<h2 id="xr-and-image-processing">XR and image processing <span class="text-muted">(3)</span></h2>
+<h2 id="xr-and-image-processing">XR and image processing <span class="text-muted">(1)</span></h2>
 
-- [AI in XR: EmotiCam](/examples/ai-xr-examples/) &mdash; About the UI The UI is made up of two sections. The first section displays the camera feed.
 - [SVG vs Canvas](/examples/svg-vs-canvas/) &mdash; SVG vs Canvas: run it in the browser, camera permission is the only setup.
-- [WebXR in the Browser](/examples/webxr-example/) &mdash; WebXR in the Browser: run it in the browser, camera permission is the only setup.
 
 <h2 id="advanced-javascript">Advanced JavaScript <span class="text-muted">(19)</span></h2>
 
@@ -104,7 +103,7 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Using Lodash in the Browser](/examples/lodash/) &mdash; Using Lodash to Simply JS Development Lodash is a popular JavaScript utility library that provides a collection of functions to help developers write concise and efficient...
 - [Using Underscore.js](/examples/underscore-js/) &mdash; Underscore JS Underscore.js is a popular JavaScript library that provides a set of utility functions for working with arrays, collections, objects, and functions. It...
 
-<h2 id="javascript-basics">JavaScript basics <span class="text-muted">(35)</span></h2>
+<h2 id="javascript-basics">JavaScript basics <span class="text-muted">(36)</span></h2>
 
 - [Array Functions and Functional Programming](/examples/array-functions/) &mdash; In functional programming, array functions (also known as array methods or higher-order functions) are functions that operate on arrays or collections of data and produce...
 - [Array.every() Examples](/examples/arrays-every-function/) &mdash; Run it in the browser and edit it as you read: simplified data validation, early exit optimization, array consistency check.
@@ -117,6 +116,7 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Fetching Data with fetch()](/examples/fetch-example/) &mdash; Fetching Data with fetch(): open it in Scribbler and run it in your browser, no setup or server.
 - [Finding an Element in an Array](/examples/find-element-in-array-examples/) &mdash; Run it in the browser and edit it as you read: includes(), find(), findindex().
 - [Functions with Default Parameters](/examples/functions-default-parameters/) &mdash; The code demonstrates the use of default parameters in JavaScript functions. Let's break down each example: **Example 1: `greet` function** The `greet` function takes two...
+- [Interactive Maps with Leaflet.js](/examples/leaflet-js-maps-example/) &mdash; Interactive Maps in JavaScript with Leaflet.js Leaflet.js provides a powerful and flexible framework for creating interactive maps on the web.
 - [JSON.stringify Examples](/examples/json-stringify-example/) &mdash; Run it in the browser and edit it as you read: nested objects and arrays, filtering and formatting, handling functions.
 - [let and const](/examples/let-and-const/) &mdash; **Explanation:** The `let` keyword ensures that the loop counter `i` is only accessible within the `for` loop's scope. Outside the loop, `i` is not defined.
 - [Maximum in an Array](/examples/maximum-in-array/) &mdash; Run it in the browser and edit it as you read: using array.prototype.reduce(), using a simple loop.

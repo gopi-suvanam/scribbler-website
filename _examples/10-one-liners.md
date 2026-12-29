@@ -5,7 +5,7 @@ layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
 notebook: "https://examples.scribbler.live/10-One-Liners.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2F10-One-Liners.jsnb"
+embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2F10-One-Liners.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2F10-One-Liners.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "10-One-Liners.jsnb"
