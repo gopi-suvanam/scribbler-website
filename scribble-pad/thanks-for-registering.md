@@ -13,7 +13,7 @@ layout: page
 - [AMA everyday at 830PM IST/3:00PM GMT](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGQ0ODhmMDUtNTBhNi00ODMxLTk3ZWMtNjRkNDMwMjg0NTY3%40thread.v2/0?context=%7b%22Tid%22%3a%22d2c98eb7-2c26-4ea8-99ca-a4ee127d9c4e%22%2c%22Oid%22%3a%22aa619f67-89e3-42bc-82f7-58843a96f0f4%22%7d)
 - [Scirbbler App](https://app.scribbler.live)
 - [Discord Discussion](https://discord.com/channels/1143427972469104673/1373630715228586095)
-- [Scribbler Docs](https://scribbler.live/docs)
+- [Scribbler Docs](https://scribbler.live/docs/)
 
 
 ### 🗓️ Important Dates
@@ -103,7 +103,7 @@ Use face-api.js, TensorFlow.js, WebXR, Three.js, A-Frame, or AR.js.
 #### Watch this space for more announcements 
 #### [Registration Link!!!](https://tally.so/r/nrp74L)
 
-#### Join the community on [Discord](https://join.scribbler.live) or check the [Scribbler Docs](https://scribbler.live/docs).
+#### Join the community on [Discord](https://join.scribbler.live) or check the [Scribbler Docs](https://scribbler.live/docs/).
 
 ---
 ## Process

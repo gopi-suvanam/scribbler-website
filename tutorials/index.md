@@ -63,4 +63,4 @@ Click here: <a href="https://scribbler.live/learn/javascript-tutorial-beginners/
 
 - [The 10-lesson JavaScript course](/learn/) for people new to JavaScript.
 - [Example notebooks](/examples/) you can run and fork.
-- [Docs](/docs) for every feature.
+- [Docs](/docs/) for every feature.

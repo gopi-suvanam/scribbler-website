@@ -29,7 +29,7 @@ Choosing is a line of configuration, not a different build, which is why ONNX is
 
 ## A model, loaded and run here
 
-The notebook below loads all-MiniLM-L6-v2, about 23 MB quantised, and turns sentences into vectors you can compare. Small enough to load in seconds on a phone. If you want the large version, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">the 1B ONNX language model is in the editor</a>, at about 1.2 GB of weights.
+The notebook turns sentences into vectors you can compare, small enough to load in seconds on a phone. It opens in its own page. If you want the large version, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">the 1B ONNX language model is in the editor</a>, at about 1.2 GB of weights.
 
 <div class="border rounded p-3 mb-3" style="max-width:620px">
   <div class="font-weight-bold mb-1">ONNX embedding model in the browser</div>

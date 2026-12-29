@@ -38,7 +38,7 @@ None of these numbers are a bug. They are the reason browser LLMs are good for p
 
 ## The notebook
 
-This runs a 1B model locally. Open the notebook, press Run, and it downloads about 0.7 GB of weights the first time; give it a minute, then it is cached and the next run is instant.
+This runs a 1B model locally. Open the notebook and press Run; the first run takes a minute while it fetches the weights, then they are cached and the next run is instant.
 
 <div class="border rounded p-3 mb-3" style="max-width:620px">
   <div class="font-weight-bold mb-1">Run Llama 3.2 1B in the browser</div>
@@ -47,7 +47,7 @@ This runs a 1B model locally. Open the notebook, press Run, and it downloads abo
   <a href="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webllm-1b.jsnb" target="_blank" rel="noopener" style="display:inline-block;background:#fede02;color:#1a1a2e;padding:10px 18px;border-radius:6px;font-weight:600;text-decoration:none;">Open the notebook</a>
 </div>
 
-<p class="mt-2">This one loads Llama 3.2 1B, about 0.7 GB. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open it in the editor</a>, or try <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">the 3B notebook</a> if you have the memory for it.</p>
+<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open it in the editor</a>, or try <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">the 3B notebook</a> if you have the memory for it.</p>
 
 ## Writing it yourself
 

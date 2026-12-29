@@ -61,7 +61,7 @@ It does not fit when you need the largest model, when your users are mostly on l
 - [TensorFlow.js examples](/tensorflow-js-examples.html)
 - [ONNX Runtime Web examples](/onnx-runtime-web.html)
 - [JavaScript playground](/javascript-playground.html) to try a runtime before committing
-- [Docs](/docs) for how notebooks work
+- [Docs](/docs/) for how notebooks work
 
 ## Questions
 

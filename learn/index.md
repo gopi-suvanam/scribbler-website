@@ -149,5 +149,5 @@ Load data, compute statistics and chart it in the page.
 
 - [Video tutorials](/tutorials/) &mdash; short walkthroughs of cells, saving, plotting and embedding.
 - [Example notebooks](/examples/) &mdash; 129 runnable notebooks to read and fork.
-- [Docs](/docs) &mdash; every feature and how to use it.
+- [Docs](/docs/) &mdash; every feature and how to use it.
 - [Teach with Scribbler](/learn/teach-with-scribbler.html) &mdash; using notebooks in a classroom.

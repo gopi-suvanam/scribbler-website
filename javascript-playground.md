@@ -33,7 +33,7 @@ A playground with one text box makes you delete your work to try the next thing.
 - Put the question in a document cell above the code, so the experiment explains itself when you come back to it.
 - Keep the output next to the code that produced it; a chart three cells down from its data is a puzzle.
 
-The [docs](/docs) cover the cell menu, and the [charting example](/examples/plotly-example/) is a small worked example of the whole loop.
+The [docs](/docs/) cover the cell menu, and the [charting example](/examples/plotly-example/) is a small worked example of the whole loop.
 
 ## A library, loaded and used, in this page
 
