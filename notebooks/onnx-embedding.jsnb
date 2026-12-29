@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "name": "ONNX embedding model in the browser",
+  "language_info": {
+   "name": "JavaScipt",
+   "version": "8.0"
+  }
+ },
+ "jsnbversion": "v0.1",
+ "cells": [
+  {
+   "code": "//>md\n# A small ONNX model, running locally\n\nThis notebook runs an ONNX sentence-embedding model (all-MiniLM-L6-v2, about 23 MB quantised) through Transformers.js, which uses ONNX Runtime Web underneath. It turns a sentence into a 384-number vector you can compare with another sentence.\n\nSmall on purpose: it downloads in seconds and runs on the CPU, so it works on a phone as well as a laptop.",
+   "status": "",
+   "output": "",
+   "type": "html"
+  },
+  {
+   "code": "globalThis.transformers = await import(\"https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2\");\nscrib.show(\"Transformers.js loaded, ONNX Runtime Web underneath\");",
+   "status": "",
+   "output": "",
+   "type": "code"
+  },
+  {
+   "code": "globalThis.extractor = await transformers.pipeline(\"feature-extraction\", \"Xenova/all-MiniLM-L6-v2\", {\n  quantized: true,\n});\nscrib.show(\"model ready: all-MiniLM-L6-v2, int8\");",
+   "status": "",
+   "output": "",
+   "type": "code"
+  },
+  {
+   "code": "const embed = async (text) =>\n  (await extractor(text, { pooling: \"mean\", normalize: true })).data;\n\nconst a = await embed(\"A JavaScript notebook runs code in the browser.\");\nconst b = await embed(\"Scribbler is a notebook for JavaScript in the page.\");\nconst c = await embed(\"The weather in Chennai is hot in May.\");\n\nconst cos = (x, y) => x.reduce((s, v, i) => s + v * y[i], 0);\nscrib.show(\"dimensions:\", a.length);\nscrib.show(\"similar (notebook vs scribbler):\", cos(a, b).toFixed(3));\nscrib.show(\"different (notebook vs weather):\", cos(a, c).toFixed(3));",
+   "status": "",
+   "output": "",
+   "type": "code"
+  }
+ ],
+ "source": "https://github.com/gopi-suvanam/scribbler",
+ "run_on_load": true
+}

@@ -29,11 +29,11 @@ Choosing is a line of configuration, not a different build, which is why ONNX is
 
 ## A model, loaded and run here
 
-The notebook below loads an ONNX model and runs it in the page.
+The notebook below loads all-MiniLM-L6-v2, about 23 MB quantised, and turns sentences into vectors you can compare. Small enough to load in seconds on a phone. If you want the large version, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">the 1B ONNX language model is in the editor</a>, at about 1.2 GB of weights.
 
-<iframe id="sandbox" title="ONNX Runtime Web notebook" src="https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/onnx-llm.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<iframe id="sandbox" title="ONNX Runtime Web notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/onnx-embedding.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
 
-<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">Open it in the editor</a>, or read <a href="/examples/onnx-experiments/">the example page</a>.</p>
+<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fonnx-embedding.jsnb">Open the embedding notebook in the editor</a>, or read <a href="/examples/onnx-experiments/">the ONNX example page</a>.</p>
 
 ## Exporting a model to ONNX
 

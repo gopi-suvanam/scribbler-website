@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "name": "WebGPU compute, no model",
+  "language_info": {
+   "name": "JavaScipt",
+   "version": "8.0"
+  }
+ },
+ "jsnbversion": "v0.1",
+ "cells": [
+  {
+   "code": "//>md\n# A compute shader, on your GPU\n\nNo model, no download. This notebook asks the browser for a GPU device, sends an array to a compute shader written in WGSL, has the GPU square every value in parallel, and reads the result back.\n\nIt is the smallest useful WebGPU program: the same shape as the kernels under a neural network, without the weights.",
+   "status": "",
+   "output": "",
+   "type": "html"
+  },
+  {
+   "code": "if (!navigator.gpu) {\n  scrib.show(\"<p style='color:red'>This browser has no WebGPU. Try Chrome or Edge.</p>\");\n} else {\n  scrib.show(\"WebGPU is available\");\n}",
+   "status": "",
+   "output": "",
+   "type": "code"
+  },
+  {
+   "code": "globalThis.adapter = await navigator.gpu.requestAdapter();\nglobalThis.device = await adapter.requestDevice();\nscrib.show(\"GPU adapter acquired:\", (adapter.info && (adapter.info.description || adapter.info.vendor)) || \"yes\");",
+   "status": "",
+   "output": "",
+   "type": "code"
+  },
+  {
+   "code": "const N = 1024;\nconst input = new Float32Array(N).map((_, i) => i);\nconst byteLength = input.byteLength;\n\nconst inputBuffer = device.createBuffer({ size: byteLength, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_DST });\nconst outputBuffer = device.createBuffer({ size: byteLength, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC });\nconst readBuffer = device.createBuffer({ size: byteLength, usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ });\n\ndevice.queue.writeBuffer(inputBuffer, 0, input);\n\nconst shader = device.createShaderModule({\n  code: `\n    @group(0) @binding(0) var<storage, read> src: array<f32>;\n    @group(0) @binding(1) var<storage, read_write> dst: array<f32>;\n    @compute @workgroup_size(64)\n    fn main(@builtin(global_invocation_id) id: vec3<u32>) {\n      let i = id.x;\n      if (i < arrayLength(&src)) {\n        dst[i] = src[i] * src[i];\n      }\n    }\n  `,\n});\n\nconst pipeline = device.createComputePipeline({ layout: \"auto\", compute: { module: shader, entryPoint: \"main\" } });\nconst bindGroup = device.createBindGroup({\n  layout: pipeline.getBindGroupLayout(0),\n  entries: [\n    { binding: 0, resource: { buffer: inputBuffer } },\n    { binding: 1, resource: { buffer: outputBuffer } },\n  ],\n});\n\nconst encoder = device.createCommandEncoder();\nconst pass = encoder.beginComputePass();\npass.setPipeline(pipeline);\npass.setBindGroup(0, bindGroup);\npass.dispatchWorkgroups(Math.ceil(N / 64));\npass.end();\nencoder.copyBufferToBuffer(outputBuffer, 0, readBuffer, 0, byteLength);\ndevice.queue.submit([encoder.finish()]);\n\nawait readBuffer.mapAsync(GPUMapMode.READ);\nconst result = new Float32Array(readBuffer.getMappedRange().slice(0));\nreadBuffer.unmap();\n\nscrib.show(\"first 8 inputs:\", Array.from(input.slice(0, 8)));\nscrib.show(\"first 8 outputs:\", Array.from(result.slice(0, 8)));\nscrib.show(\"last output (1023 squared):\", result[N - 1]);",
+   "status": "",
+   "output": "",
+   "type": "code"
+  }
+ ],
+ "source": "https://github.com/gopi-suvanam/scribbler",
+ "run_on_load": true
+}
