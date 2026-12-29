@@ -368,7 +368,7 @@ def main():
             lines.append(f'- [{a["title"]}](/examples/{a["slug"]}/) &mdash; {a["description"]}')
         lines.append("")
     lines.append('<p class="mt-4"><a href="https://app.scribbler.live/">Open a blank notebook in the app</a> '
-                 'or read the <a href="/docs">docs</a> and the <a href="/learn/">10-lesson JavaScript course</a>.</p>')
+                 'or read the <a href="/docs/">docs</a> and the <a href="/learn/">10-lesson JavaScript course</a>.</p>')
     os.makedirs(os.path.join(site, "examples"), exist_ok=True)
     open(os.path.join(site, "examples", "index.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print(f"{len(items)} unique notebooks, {len(chosen)} pages written, {skipped} skipped")

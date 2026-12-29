@@ -53,7 +53,7 @@ The line is roughly: a snippet you can paste in under a minute belongs here. Any
 - [Online JavaScript notebook](/javascript-notebook.html) when you want cells, saving and sharing rather than one throwaway snippet.
 - [JavaScript playground](/javascript-playground.html) when you want to try a library rather than a line.
 - [Learn JavaScript interactively](/interactive-javascript-tutorial.html) if you are starting from the beginning.
-- [Docs](/docs) for the keyboard shortcuts and the file menu.
+- [Docs](/docs/) for the keyboard shortcuts and the file menu.
 
 ## Questions
 

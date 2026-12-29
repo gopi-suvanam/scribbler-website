@@ -38,7 +38,12 @@ The first two are the ones that surprise people. They work, and they are not fas
 
 This one has nothing to download. It asks for a GPU device, runs a WGSL compute shader over an array and reads the result back, which is the same shape as the kernels under a neural network minus the weights. If you want the image-generation version instead, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWeb-SD-Testing.jsnb">open the Stable Diffusion notebook in the editor</a>; that one downloads a couple of gigabytes of weights before it draws anything.
 
-<iframe id="sandbox" title="WebGPU compute notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webgpu-compute.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<div class="border rounded p-3 mb-3" style="max-width:620px">
+  <div class="font-weight-bold mb-1">WebGPU compute, no model</div>
+  <p class="mb-2">Squares an array on the GPU with a WGSL compute shader, the same shape as the kernels under a neural network minus the weights.</p>
+  <p class="mb-3 text-muted">Download: nothing. There are no weights to fetch.</p>
+  <a href="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webgpu-compute.jsnb" target="_blank" rel="noopener" style="display:inline-block;background:#fede02;color:#1a1a2e;padding:10px 18px;border-radius:6px;font-weight:600;text-decoration:none;">Open the notebook</a>
+</div>
 
 <p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebgpu-compute.jsnb">Open the compute notebook in the editor</a>, or see <a href="/examples/#ai-and-data-science">all AI examples</a>.</p>
 

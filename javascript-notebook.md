@@ -28,7 +28,7 @@ The cell is the unit. Each cell is either code or a document cell, and each keep
 - **Libraries load on demand** with `scrib.loadScript(url)`, which is how a notebook gets Plotly, Lodash or TensorFlow.js without a build step.
 - **Everything runs client side.** The notebook is a static page, so it can be hosted anywhere, including your own GitHub Pages.
 
-The [docs](/docs) cover each of these in detail, and [the 10-lesson course](/learn/) teaches JavaScript itself through notebooks.
+The [docs](/docs/) cover each of these in detail, and [the 10-lesson course](/learn/) teaches JavaScript itself through notebooks.
 
 ## A working notebook, in this page
 
@@ -72,7 +72,7 @@ When a plain script is the better tool, it usually shows up fast: if nobody need
 
 **Can I use npm packages?** You can load a UMD build from a CDN with `scrib.loadScript`, and ES modules are supported. There is no `npm install` step.
 
-**Can I embed a notebook in my own page?** Yes, with one iframe. The [docs](/docs) have the snippet, and the [video tutorials](/tutorials/) walk through it.
+**Can I embed a notebook in my own page?** Yes, with one iframe. The [docs](/docs/) have the snippet, and the [video tutorials](/tutorials/) walk through it.
 
 **Is it free?** Yes. Scribbler is open source under the MIT licence.
 

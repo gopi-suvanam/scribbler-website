@@ -60,7 +60,7 @@ It suits people who learn by doing and who already have a reason to want JavaScr
 - [JavaScript playground](/javascript-playground.html) once you want to try things beyond the lessons.
 - [Online JavaScript compiler](/online-javascript-compiler.html) for a quick check of one snippet.
 - [Example notebooks](/examples/) to see what the language is for, once you have the basics.
-- [Docs](/docs) for how the notebook itself works.
+- [Docs](/docs/) for how the notebook itself works.
 
 ## Questions
 

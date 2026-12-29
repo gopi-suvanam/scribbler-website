@@ -181,7 +181,7 @@ Both Scribbler and Jupyter are interactive notebook tools that allow for live co
 
 **Tutorials and Documentation**:
 - [Getting Started with Scribbler](https://scribbler.live/tutorials/) - Official tutorials to help you get started with Scribbler.
-- [Scribbler Documentation](https://scribbler.live/docs) - Comprehensive documentation covering all features, usage examples, and API references.
+- [Scribbler Documentation](https://scribbler.live/docs/) - Comprehensive documentation covering all features, usage examples, and API references.
 - [List of Sample Scribbler Notebooks](https://scribbler.live/samples.html) - Samples/boilerplates to start experimenting/building using Scribbler.
 
 These resources should help you get started with Scribbler, learn more about its capabilities, and connect with the community for support and collaboration. If you have any specific questions or need further assistance, feel free to ask!
