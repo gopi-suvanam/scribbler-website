@@ -1,0 +1,79 @@
+---
+title: ONNX Runtime Web examples
+description: "Run ONNX models in the browser with ONNX Runtime Web, on WebGPU, WebNN or WASM. For models you trained or exported elsewhere and want to run in a page."
+layout: page
+permalink: /onnx-runtime-web.html
+show_in_menu: false
+schema: SoftwareApplication
+schema_description: "Scribbler runs ONNX Runtime Web notebooks in the browser, executing ONNX models on WebGPU, WebNN or WASM with no server."
+last_modified_at: 2026-12-29
+---
+
+<div class="border rounded p-3 mb-4">
+<strong>Short version.</strong> ONNX Runtime Web runs a model you exported from PyTorch or scikit-learn, in the page, on whichever backend the browser has: WebGPU, WebNN or WASM. It is the shortest path from a model you already have to something a web page can run. <a href="https://app.scribbler.live/">Open a notebook</a>.
+</div>
+
+## Why ONNX rather than a JavaScript framework
+
+If the model already exists in Python, retraining it in TensorFlow.js is wasted work. Export it to ONNX, load it in the page, and the browser becomes a deployment target rather than a rewrite.
+
+That is the whole argument. The model stays in the framework it was built in, and the web page gets a runtime that speaks the same file format.
+
+## Three backends, one file
+
+- **WebGPU** executes the graph on the GPU. Fastest where it is supported, and what to use for anything convolutional.
+- **WebNN** targets the platform's own neural network API, which can reach NPUs on some hardware. Availability is narrower.
+- **WASM** runs on the CPU with SIMD. Slowest, and the one that always works.
+
+Choosing is a line of configuration, not a different build, which is why ONNX is a reasonable default when you do not know what your users are on.
+
+## A model, loaded and run here
+
+The notebook below loads an ONNX model and runs it in the page.
+
+<iframe id="sandbox" title="ONNX Runtime Web notebook" src="https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/onnx-llm.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+
+<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">Open it in the editor</a>, or read <a href="/examples/onnx-experiments/">the example page</a>.</p>
+
+## Exporting a model to ONNX
+
+The export happens in Python, once:
+
+```python
+torch.onnx.export(model, dummy_input, "model.onnx", opset_version=17)
+```
+
+Then in the notebook: load `onnxruntime-web`, create a session with the backend you want, and feed it a tensor of the right shape. The shape is the part that goes wrong; check the model's input signature before blaming the runtime.
+
+## When ONNX Runtime Web is the right choice
+
+Use it when the model exists outside JavaScript, when you want one artefact that runs on several backends, or when you are deploying a model to a page and want the smallest runtime.
+
+It is the wrong choice when you want to train in the page (that is TensorFlow.js) or when the model is a large language model that WebLLM already handles well.
+
+## Related
+
+- [AI in the browser](/ai-in-browser.html), the wider map.
+- [TensorFlow.js examples](/tensorflow-js-examples.html) if you are training rather than deploying.
+- [WebGPU examples](/webgpu-examples.html) for the backend underneath.
+- [Run an LLM in the browser](/run-llm-in-browser.html) for the language model case.
+
+## Questions
+
+**Can I run any ONNX model in the browser?** Only if it fits in memory and its operators are implemented by the runtime. Check the operator coverage before you promise it works.
+
+**Which backend should I pick?** WebGPU for speed, WASM for reliability. Detect and fall back rather than assuming.
+
+**Do I need to convert my model?** If it is not already ONNX, yes. PyTorch and scikit-learn both have exporters.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Can any ONNX model run in a browser?", "acceptedAnswer": {"@type": "Answer", "text": "Only models that fit in browser memory and whose operators the runtime implements. Check operator coverage before relying on one."}},
+    {"@type": "Question", "name": "Which ONNX Runtime Web backend should I use?", "acceptedAnswer": {"@type": "Answer", "text": "WebGPU where it is available for speed, WASM as the reliable fallback. Detect support and fall back rather than assuming."}},
+    {"@type": "Question", "name": "How do I get my model into ONNX?", "acceptedAnswer": {"@type": "Answer", "text": "Export it once in Python. PyTorch has torch.onnx.export and scikit-learn models can be converted with skl2onnx."}}
+  ]
+}
+</script>

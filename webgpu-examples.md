@@ -1,0 +1,76 @@
+---
+title: WebGPU examples
+description: "What a browser can do with WebGPU now: run a language model, generate an image, compute on the GPU. Real examples that run in the page, with the cost of each stated."
+layout: page
+permalink: /webgpu-examples.html
+show_in_menu: false
+schema: SoftwareApplication
+schema_description: "Scribbler runs WebGPU examples in the browser, from Stable Diffusion image generation to language models and GPU compute, in runnable notebooks."
+last_modified_at: 2026-12-29
+---
+
+<div class="border rounded p-3 mb-4">
+<strong>Short version.</strong> WebGPU gives a web page real access to the graphics card, for compute as well as drawing. That is what made models in the browser practical. Below is a working example, plus what each kind of WebGPU workload costs. <a href="https://app.scribbler.live/">Open a notebook</a>.
+</div>
+
+## What WebGPU changed
+
+WebGL was built for drawing triangles. You could compute with it by pretending your data was a texture, which is why the early browser ML demos were slow and strange. WebGPU exposes compute shaders properly, with storage buffers, workgroups and a real memory model.
+
+For a notebook that means three things are now ordinary:
+
+- **Matrix maths on the GPU**, which is what every neural network is.
+- **Image work at texture speed**: filters, diffusion, upscaling.
+- **Parallel computation** on arrays that are large enough to be worth the transfer.
+
+## What each workload actually costs
+
+| Workload | What it needs | Rough time on a laptop |
+| --- | --- | --- |
+| A quantised 1B language model | about 1 GB download, 2 GB of GPU memory | a few tokens a second |
+| Stable Diffusion, 512px | about 2 GB download, 4 GB of GPU memory | 10 to 40 seconds an image |
+| A small trained network | kilobytes | milliseconds |
+| Array computation | nothing but the data | milliseconds to seconds, by size |
+
+The first two are the ones that surprise people. They work, and they are not fast.
+
+## A diffusion model, running here
+
+This notebook generates images with Stable Diffusion on WebGPU. It downloads a large model the first time, so expect a wait before the first image, and do not open it on a metered connection.
+
+<iframe id="sandbox" title="Stable Diffusion WebGPU notebook" src="https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/Web-SD-Testing.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+
+<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWeb-SD-Testing.jsnb">Open it in the editor</a>, or see <a href="/examples/#ai-and-data-science">all AI examples</a>.</p>
+
+## When WebGPU is the right choice
+
+Use it when the work is parallel, the data is already in the page, and the alternative is a round trip to a server. Skip it when the computation is small: moving data to the GPU costs more than the calculation saves, and a plain loop in a cell will beat a badly sized workgroup every time.
+
+Check for support before you rely on it. `navigator.gpu` is present in Chrome and Edge, and in recent Safari and Firefox. A page that assumes it will fail silently on the rest.
+
+## Related
+
+- [AI in the browser](/ai-in-browser.html), the wider map.
+- [Run an LLM in the browser](/run-llm-in-browser.html) for the language model case.
+- [ONNX Runtime Web examples](/onnx-runtime-web.html) for models that use WebGPU as one of several backends.
+- [TensorFlow.js examples](/tensorflow-js-examples.html) for training.
+
+## Questions
+
+**Is WebGPU faster than WebGL for compute?** Yes, substantially, because it has compute shaders and real storage buffers rather than a texture workaround.
+
+**Which browsers support it?** Chrome and Edge ship it. Safari and Firefox have it in current releases. Older browsers fall back to WebGL or WASM.
+
+**Can I run Stable Diffusion on a phone?** Not usefully. The memory is not there, and the heat is real.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Is WebGPU faster than WebGL for computation?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. WebGPU has compute shaders and storage buffers, where WebGL made you encode data as textures."}},
+    {"@type": "Question", "name": "Which browsers support WebGPU?", "acceptedAnswer": {"@type": "Answer", "text": "Chrome and Edge ship it, and Safari and Firefox support it in current releases. Older browsers fall back to WebGL or WASM."}},
+    {"@type": "Question", "name": "Can Stable Diffusion run in a browser?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on a laptop GPU with about 4 GB of graphics memory. It takes tens of seconds per image and is not practical on a phone."}}
+  ]
+}
+</script>
