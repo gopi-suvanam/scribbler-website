@@ -31,7 +31,12 @@ Choosing is a line of configuration, not a different build, which is why ONNX is
 
 The notebook below loads all-MiniLM-L6-v2, about 23 MB quantised, and turns sentences into vectors you can compare. Small enough to load in seconds on a phone. If you want the large version, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2Fonnx-llm.jsnb">the 1B ONNX language model is in the editor</a>, at about 1.2 GB of weights.
 
-<iframe id="sandbox" title="ONNX Runtime Web notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/onnx-embedding.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<div class="border rounded p-3 mb-3" style="max-width:620px">
+  <div class="font-weight-bold mb-1">ONNX embedding model in the browser</div>
+  <p class="mb-2">Turns sentences into vectors with all-MiniLM-L6-v2 through ONNX Runtime Web, then compares them.</p>
+  <p class="mb-3 text-muted">Download: about 23 MB of weights the first time, then cached.</p>
+  <a href="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/onnx-embedding.jsnb" target="_blank" rel="noopener" style="display:inline-block;background:#fede02;color:#1a1a2e;padding:10px 18px;border-radius:6px;font-weight:600;text-decoration:none;">Open the notebook</a>
+</div>
 
 <p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fonnx-embedding.jsnb">Open the embedding notebook in the editor</a>, or read <a href="/examples/onnx-experiments/">the ONNX example page</a>.</p>
 
