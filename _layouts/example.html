@@ -21,9 +21,15 @@ layout: default
                         allowfullscreen></iframe>
             </div>
 
-            <section class="scope-markdown">
-                {{ content }}
+            {% assign body_text = content | strip_html | strip %}
+            {% if body_text != "" %}
+            <section class="example-about mt-4">
+                <h2 class="h4">About this example</h2>
+                <div class="scope-markdown">
+                    {{ content }}
+                </div>
             </section>
+            {% endif %}
 
             {% if page.headings and page.headings.size > 0 %}
             <section class="mt-4">

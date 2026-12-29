@@ -1,6 +1,6 @@
 ---
 title: "Sample Implementation of Genetic Algorithm"
-description: "Explanation of the Genetic Algorithm Implementation GeneticAlgorithm Class - The `GeneticAlgorithm` class represents the genetic algorithm with parameters such as..."
+description: "A genetic algorithm implemented from scratch in JavaScript: selection, crossover and mutation, with a population you can watch evolve."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"

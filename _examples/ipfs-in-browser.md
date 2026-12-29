@@ -1,6 +1,6 @@
 ---
 title: "IPFS in the Browser"
-description: "IPFS in Browser IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It provides..."
+description: "IPFS in Browser. IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It..."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#libraries-and-apis
 ---
 
-IPFS in Browser IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It provides a way to address and retrieve content based on the content itself rather than its location on a specific server or network. As of 2023, IPFS is the most popular platform for storing files in a decentralized form. Along with along with libp2p and Smart Contracts, IPFS is a key building block of decentralized computing. This notebook explores accessing IPFS through ipfs-js in the browser.
+It provides a way to address and retrieve content based on the content itself rather than its location on a specific server or network. As of 2023, IPFS is the most popular platform for storing files in a decentralized form. Along with along with libp2p and Smart Contracts, IPFS is a key building block of decentralized computing. This notebook explores accessing IPFS through ipfs-js in the browser.

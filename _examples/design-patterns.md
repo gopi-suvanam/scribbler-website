@@ -1,6 +1,6 @@
 ---
 title: "Design Patterns in JavaScript"
-description: "Introduction to Design Patterns Design patterns in JavaScript provide reusable solutions to common problems encountered during software development, promoting code..."
+description: "Reusable solutions to common JavaScript problems, worked through as runnable examples: module, singleton, observer, factory and the rest."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"

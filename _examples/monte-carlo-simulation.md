@@ -1,6 +1,6 @@
 ---
 title: "Monte Carlo Simulation in JavaScript"
-description: "Monte Carlo Simulation for Estimating the Value of π Let's demonstrate a simple Monte Carlo simulation in JavaScript to estimate the value of π using random sampling in a..."
+description: "Estimate the value of pi with a Monte Carlo simulation, then watch the estimate converge as the sample grows."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"

@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Run it in the browser and edit it as you read: generators, infinite sequence generator, custom iterators.
+

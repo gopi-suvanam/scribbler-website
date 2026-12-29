@@ -1,6 +1,6 @@
 ---
-title: "Gradient Descent in JavaScript"
-description: "Gradient Descent for Minimizing a Generic Function (Two Variables) - We define a `gradientDescent2D` function that takes a generic function `f(x, y)` as input and performs..."
+title: "Gradient Descent for Minimizing a Generic Function (Two Variables)"
+description: "Gradient descent on a two-variable function, with the path to the minimum plotted as it walks there."
 layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"

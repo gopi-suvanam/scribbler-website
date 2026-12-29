@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Kaprekar Constant: run it in the browser and change the parameters as you read.
+

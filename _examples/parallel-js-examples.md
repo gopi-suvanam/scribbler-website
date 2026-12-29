@@ -12,8 +12,8 @@ source_path: "Libraries-APIs/Parallel-JS-Examples.jsnb"
 last_modified_at: 2026-03-25
 related:
 - ethereum-metamask
-- image-libraries
 - ipfs-in-browser
+- image-libraries
 headings:
 - "Calculating Value of PI using Parallel.js"
 crumbs:
@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#libraries-and-apis
 ---
 
-Parallel Computing with Parallel.js: run it in the browser and swap in your own inputs.
+

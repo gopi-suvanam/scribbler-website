@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Unit Testing Web Apps Scribbler provides a flexible and interactive environment for unit testing web applications.
+

@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#finance
 ---
 
-Automated Market Making Simulation This notebook explores Monte-Carlo simulation of an Automated Market Maker . This uses libraries from my other project DI-Libs . This notebook is built for experimentation in simulations and also for illustrating the use of DI-Libs for plotting, array calculations.
+Automated Market Making Simulation This notebook explores Monte-Carlo simulation of an Automated Market Maker . This notebook is built for experimentation in simulations and also for illustrating the use of DI-Libs for plotting, array calculations.

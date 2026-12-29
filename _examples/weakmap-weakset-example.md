@@ -24,4 +24,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: weakmap, weakset.
+

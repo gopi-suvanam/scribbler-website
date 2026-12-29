@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Google Analytics Dashboard: open it in Scribbler and run it in your browser, no setup or server.
+

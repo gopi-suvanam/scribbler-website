@@ -24,4 +24,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Run it in the browser and edit it as you read: object.freeze(), deep freeze.
+

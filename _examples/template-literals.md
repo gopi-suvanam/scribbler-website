@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-This lesson demonstrates the versatility and benefits of using template literals in your JavaScript code. They significantly improve code readability and simplify string manipulation tasks. Remember to use `scrib.show()` to display the output within the Scribbler environment.
+Remember to use `scrib.show()` to display the output within the Scribbler environment.

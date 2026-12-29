@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Spectral Analysis: run it in the browser and change the parameters as you read.
+

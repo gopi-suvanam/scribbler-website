@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: simplified conditional statements, in numberics, no more classics.
+

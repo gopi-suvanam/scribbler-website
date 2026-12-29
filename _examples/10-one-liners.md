@@ -28,4 +28,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: check if a string is a palindrome, find the maximum in an array, remove duplicates from an array.
+

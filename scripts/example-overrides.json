@@ -18,7 +18,7 @@
   "title": "Black-Scholes Simulation"
  },
  "gradient-descent": {
-  "title": "Gradient Descent in JavaScript"
+  "description": "Gradient descent on a two-variable function, with the path to the minimum plotted as it walks there."
  },
  "es6-examples": {
   "title": "ES6 Features in JavaScript"
@@ -33,7 +33,7 @@
   "title": "Testing REST APIs from a Notebook"
  },
  "html5-image-processing": {
-  "title": "Image Processing with HTML5 Canvas"
+  "description": "Edit images in the browser with the HTML5 canvas: draw, filter, transform and export, with the code in the page."
  },
  "webllm-experiments": {
   "title": "Running LLMs in the Browser with WebLLM"
@@ -123,7 +123,7 @@
   "title": "Financial Functions in JavaScript"
  },
  "financial-risk-management": {
-  "title": "Financial Risk Calculations"
+  "description": "Value at risk, drawdown and volatility worked through in JavaScript, with the numbers computed in the page."
  },
  "sorting-arrays-in-javascript": {
   "title": "Sorting Arrays in JavaScript"
@@ -132,7 +132,7 @@
   "title": "Using Underscore.js"
  },
  "design-patterns": {
-  "title": "Design Patterns in JavaScript"
+  "description": "Reusable solutions to common JavaScript problems, worked through as runnable examples: module, singleton, observer, factory and the rest."
  },
  "spectral-analysis": {
   "title": "Spectral Analysis"
@@ -252,10 +252,10 @@
   "title": "Interactive Maps with Leaflet.js"
  },
  "web-audio-api": {
-  "title": "Web Audio API"
+  "description": "Build sound into a page with the Web Audio API: oscillators, envelopes, effects and real-time synthesis."
  },
  "image-libraries": {
-  "title": "Image Processing Libraries"
+  "description": "The JavaScript libraries worth knowing for image work in the browser, and what each one is good at."
  },
  "parallel-js-examples": {
   "title": "Parallel Computing with Parallel.js"
@@ -298,5 +298,14 @@
  },
  "array-functions": {
   "title": "Array Functions and Functional Programming"
+ },
+ "genetic-algorithm": {
+  "description": "A genetic algorithm implemented from scratch in JavaScript: selection, crossover and mutation, with a population you can watch evolve."
+ },
+ "scientific-computation": {
+  "description": "A tour of the numerical work a browser can do: solving linear systems, root finding, integration and matrix operations, all in JavaScript."
+ },
+ "monte-carlo-simulation": {
+  "description": "Estimate the value of pi with a Monte Carlo simulation, then watch the estimate converge as the sample grows."
  }
 }

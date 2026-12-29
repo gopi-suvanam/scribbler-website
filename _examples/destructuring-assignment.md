@@ -1,6 +1,6 @@
 ---
 title: "Destructuring Assignment"
-description: "Significantly enhances the readability and efficiency of JavaScript code. Its flexible capabilities for handling arrays and objects make it a valuable tool for any..."
+description: "Significantly enhances the readability and efficiency of. JavaScript code. Its flexible capabilities for handling arrays and objects make it a valuable tool for any..."
 layout: example
 category: "JavaScript basics"
 category_slug: "javascript-basics"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Destructuring assignment significantly enhances the readability and efficiency of JavaScript code. Its flexible capabilities for handling arrays and objects make it a valuable tool for any JavaScript developer.
+Destructuring assignment significantly enhances the readability and efficiency of JavaScript code.

@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Spread vs Rest: open it in Scribbler and run it in your browser, no setup or server.
+

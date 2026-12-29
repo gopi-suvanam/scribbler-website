@@ -27,6 +27,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Using Lodash to Simply JS Development Lodash is a popular JavaScript utility library that provides a collection of functions to help developers write concise and efficient code.
-
 Loading Lodash Dynamically It offers a wide range of utility functions, including ones for data manipulation, functional programming, and simplifying common tasks. Lodash is widely used in both front-end and back-end JavaScript development and is known for its performance and versatility.

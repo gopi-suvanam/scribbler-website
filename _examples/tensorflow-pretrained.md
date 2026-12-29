@@ -26,4 +26,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-Using Pretrained Tensorflow Text Models TensorFlow.js empowers web developers to harness the full potential of machine learning directly within the browser environment
+

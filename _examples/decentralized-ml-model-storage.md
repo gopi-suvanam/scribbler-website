@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-ML Model Using Brain.js This notebook explores building a machine learning model for digit recignition in the browser. The notebook can be used to store the model and also load it later. This framework can be used for building and deploying machines learning models without a server.
+This framework can be used for building and deploying machines learning models without a server.

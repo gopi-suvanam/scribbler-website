@@ -12,8 +12,8 @@ source_path: "Libraries-APIs/Particle-Js.jsnb"
 last_modified_at: 2026-03-25
 related:
 - ethereum-metamask
-- image-libraries
 - ipfs-in-browser
+- image-libraries
 headings: []
 crumbs:
 - name: Examples
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#libraries-and-apis
 ---
 
-Particle Effects with particles.js: run it in the browser and swap in your own inputs.
+

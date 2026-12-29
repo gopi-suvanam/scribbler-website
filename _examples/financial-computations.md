@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#finance
 ---
 
-Financial Computation JavaScript, with its flexibility and ease of use, is well-suited for performing financial calculations.
+

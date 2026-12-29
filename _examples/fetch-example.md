@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Fetching Data with fetch(): open it in Scribbler and run it in your browser, no setup or server.
+

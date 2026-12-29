@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: simplified data validation, early exit optimization, array consistency check.
+

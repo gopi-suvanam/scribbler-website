@@ -1,6 +1,6 @@
 ---
-title: "Financial Risk Calculations"
-description: "Financial Risk Management Calculations in JavaScript Implementing financial risk management tools in JavaScript"
+title: "Financial Risk Management Calculations in JavaScript"
+description: "Value at risk, drawdown and volatility worked through in JavaScript, with the numbers computed in the page."
 layout: example
 category: "Finance"
 category_slug: "finance"

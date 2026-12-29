@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Run it in the browser and edit it as you read: riemann sum, trapezoidal rule, simpson's rule.
+

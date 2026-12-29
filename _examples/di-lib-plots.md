@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-Example of using sister project: DI-Libs DI-Libs extends the Array prototype to make plotting easy. It also gives additional functionalities. This notebook illustrates the use of DI-Libs . Click play button to see the graphs getting plotted in each cell. The library is very userfriendly and interacts well with Scribbler. To start with you can simply do: x.plot() //x is any Array
+This notebook illustrates the use of DI-Libs . Click play button to see the graphs getting plotted in each cell. The library is very userfriendly and interacts well with Scribbler. To start with you can simply do: x.plot() //x is any Array

@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Scribbler for Time Series Analysis in Data Science Projects Scribbler can load, analyze, and visualize time series data directly in your browser and you can apply advanced statistical models like ARIMA for forecasting.
+

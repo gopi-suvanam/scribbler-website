@@ -26,4 +26,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: lastindexof() – find the last occurrence, includes(), check if a string contains a word, startswith() – check if a string...
+
