@@ -5,6 +5,7 @@ show_in_menu: true
 layout: page
 schema: SoftwareApplication
 schema_description: Scribbler is a JavaScript notebook and online compiler that runs entirely in the browser. Write JavaScript and HTML cells, run them, plot, load libraries and publish notebooks without a server.
+canonical: /docs
 last_modified_at: 2026-12-29
 ---
 
