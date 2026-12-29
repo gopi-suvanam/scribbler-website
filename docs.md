@@ -186,15 +186,21 @@ This displays the menu, code input and the output. If you want to see only the o
 ```html
 	<iframe src="https://app.scribbler.live/sandbox.html#./examples/Hello-world.jsnb" height="400" width="100%" style="width:100%;border: thin solid black;" allowfullscreen="" frameborder="0" sandbox="allow-scripts allow-top-navigation-by-user-activation allow-popups"></iframe>
 ```
-To embed a notebook directly from GitHub, use the following syntax:
+To embed a public GitHub notebook in the output-only view, put `github:OWNER/REPO/PATH` after the `#` in the `sandbox.html` URL. This example loads the Hello World notebook from Scribbler's repository:
 
 ```html
-<iframe id="sandbox" style="width:100%;height:100%" src ="https://app.scribbler.live/sandbox.html?jsnb=github:user/repository/path-to-file"></iframe>
+<iframe
+  src="https://app.scribbler.live/sandbox.html#github:gopi-suvanam/scribbler/examples/Hello-world.jsnb"
+  title="Scribbler Hello World notebook"
+  width="100%"
+  height="400"
+  sandbox="allow-scripts allow-top-navigation-by-user-activation allow-popups"
+></iframe>
 ```
-- Please exercise caution and embed a notebook in your page only if you trust its content and source.
-- You can also use `sandbox="allow-scripts"` to embed the notebook in a sandboxed environment.
-This runs the notebook in a sandboxed environment.
-- If you want the code of the notebook to run when the notebook is loaded in the embedded page, click "Run the code when the file is loaded" in Edit->Options menu.
+
+Embed notebooks from sources you trust. To run their code when the embed opens, enable **Run the code when the file is loaded** in **Edit → Options**, then save and publish the updated notebook file.
+
+Open the page containing the iframe in a fresh browser profile before sharing it. For this example, check that the **Welcome to Scribbler** heading appears. For your own notebook, check that the expected cells and any automatic output appear. If you need a separate Chrome session for this check, see this <a href="https://cloudbrowser.tv/browser-in-browser#browser-profiles" rel="noreferrer">guide to using a separate browser profile</a>.
 
 ### Publishing Notebooks
 First, push the notebook to Github or any other online repo. Now that your notebook is connected to GitHub, click on the Publish button at the top menu. This will generate three published links:
