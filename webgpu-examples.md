@@ -34,13 +34,13 @@ For a notebook that means three things are now ordinary:
 
 The first two are the ones that surprise people. They work, and they are not fast.
 
-## A diffusion model, running here
+## A compute shader, running here
 
-This notebook generates images with Stable Diffusion on WebGPU. It downloads a large model the first time, so expect a wait before the first image, and do not open it on a metered connection.
+This one has nothing to download. It asks for a GPU device, runs a WGSL compute shader over an array and reads the result back, which is the same shape as the kernels under a neural network minus the weights. If you want the image-generation version instead, <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWeb-SD-Testing.jsnb">open the Stable Diffusion notebook in the editor</a>; that one downloads a couple of gigabytes of weights before it draws anything.
 
-<iframe id="sandbox" title="Stable Diffusion WebGPU notebook" src="https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/Web-SD-Testing.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<iframe id="sandbox" title="WebGPU compute notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webgpu-compute.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
 
-<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWeb-SD-Testing.jsnb">Open it in the editor</a>, or see <a href="/examples/#ai-and-data-science">all AI examples</a>.</p>
+<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebgpu-compute.jsnb">Open the compute notebook in the editor</a>, or see <a href="/examples/#ai-and-data-science">all AI examples</a>.</p>
 
 ## When WebGPU is the right choice
 

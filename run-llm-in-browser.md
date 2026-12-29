@@ -10,7 +10,7 @@ last_modified_at: 2026-12-29
 ---
 
 <div class="border rounded p-3 mb-4">
-<strong>Short version.</strong> WebLLM loads a quantised model into the page and runs it on WebGPU. Llama, Phi and Gemma all work. The first load downloads the weights, after that the model runs on your GPU with no key, no account and no network. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">Open the notebook</a>.
+<strong>Short version.</strong> WebLLM loads a quantised model into the page and runs it on WebGPU. Llama, Phi and Gemma all work. The first load downloads the weights, after that the model runs on your GPU with no key, no account and no network. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open the notebook</a>.
 </div>
 
 ## What actually happens when you press run
@@ -23,7 +23,7 @@ There is no hidden server in that sequence. You can disconnect the network after
 
 ## What it costs
 
-- **Download.** A 1B model is roughly 600 MB to 1 GB at 4-bit. A 3B model is 1.5 to 2 GB. A 7B model is around 4 GB and will not fit on many laptops.
+- **Download.** A 1B model is roughly 1 GB at 4-bit, which is what this page embeds. A 3B model is about 2.2 GB. A 7B model is around 4 GB and will not fit on many laptops.
 - **Memory.** The model sits in GPU memory, alongside everything else the tab is doing. On a machine with 8 GB of shared memory, a 3B model is comfortable and a 7B one is not.
 - **Speed.** On a laptop GPU, a 3B model generates a few tokens a second. That is readable, not fast. On a phone it is usually unusable.
 
@@ -38,11 +38,11 @@ None of these numbers are a bug. They are the reason browser LLMs are good for p
 
 ## The notebook
 
-This runs a model locally. Expect a download on first run, and give it a minute.
+This runs a 1B model locally. Press Run and it downloads about 0.7 GB of weights the first time; give it a minute, then it is cached and the next run is instant.
 
-<iframe id="sandbox" title="WebLLM notebook" src="https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/WebLLM-Experiments.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
+<iframe id="sandbox" title="WebLLM notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webllm-1b.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
 
-<p class="mt-2"><a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">Open it in the editor</a> or read <a href="/examples/webllm-experiments/">the example page</a>.</p>
+<p class="mt-2">This one loads Llama 3.2 1B, about 0.7 GB. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open it in the editor</a>, or try <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">the 3B notebook</a> if you have the memory for it.</p>
 
 ## Writing it yourself
 
@@ -74,7 +74,7 @@ If you need a hosted model instead, the [OpenAI](/2025/08/08/Using-OpenAI-APIs-i
 
 ## Questions
 
-**Which models can I run?** Anything WebLLM supports: Llama 3.2 in 1B and 3B, Phi, Gemma and a few others, in quantised builds.
+**Which models can I run?** Anything WebLLM supports: Llama 3.2 in 1B and 3B, Phi, Gemma and a few others, in quantised builds. This page uses the 1B at about 0.7 GB; the 3B is about 2.2 GB.
 
 **Is anything sent to a server?** The model download is a normal HTTPS fetch from a CDN. The prompts and answers never leave the tab.
 
