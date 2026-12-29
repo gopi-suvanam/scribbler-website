@@ -1,0 +1,24 @@
+---
+title: "Spectral Analysis"
+description: "Spectral Analysis: run it in the browser and change the parameters as you read."
+layout: example
+category: "Scientific computing"
+category_slug: "scientific-computing"
+notebook: "https://examples.scribbler.live/Scientific%20Computation/spectral-analysis.jsnb"
+embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2Fspectral-analysis.jsnb"
+open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2Fspectral-analysis.jsnb"
+source_site: "examples.scribbler.live"
+source_path: "Scientific Computation/spectral-analysis.jsnb"
+related:
+- agent-based-models
+- alternating-sequence
+- phsyics-visualization
+headings: []
+crumbs:
+- name: Examples
+  url: /examples/
+- name: "Scientific computing"
+  url: /examples/#scientific-computing
+---
+
+Spectral Analysis: run it in the browser and change the parameters as you read.

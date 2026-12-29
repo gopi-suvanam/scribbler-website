@@ -1,8 +1,22 @@
 ---
-title: Docs
-description: Features and How-to of Scribbler
+title: Scribbler docs
+description: "How Scribbler works, from cells and the file menu to saving to the browser, GitHub and GitLab, URL structure, special functions, keyboard shortcuts and embedding."
 show_in_menu: true
+layout: page
+schema: SoftwareApplication
+schema_description: Scribbler is a JavaScript notebook and online compiler that runs entirely in the browser. Write JavaScript and HTML cells, run them, plot, load libraries and publish notebooks without a server.
 ---
+
+<div class="border rounded p-3 mb-4">
+<strong>Start here.</strong>
+New to Scribbler? Read <a href="/learn/">the 10-lesson JavaScript course</a> or open
+<a href="/examples/">the example notebooks</a> and run one. Looking for a feature:
+jump to <a href="#cells">cells</a>, <a href="#file-menu---loading-and-saving">the file menu</a>,
+<a href="#url-structure">URL structure</a> or <a href="#keyboard-shortcuts">keyboard shortcuts</a>.
+Developer notes live in <a href="https://app.scribbler.live/CODE-DOCS">code docs</a>, and the
+special functions the AI coder uses are in
+<a href="https://app.scribbler.live/SPECIAL-FUNCTIONS">special functions</a>.
+</div>
 
 ## Installation
 

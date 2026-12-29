@@ -1,0 +1,24 @@
+---
+title: "GPU Programming with GPU.js"
+description: "GPU Programming with GPU.js: open it in Scribbler and run it in your browser, no setup or server."
+layout: example
+category: "Advanced JavaScript"
+category_slug: "advanced-javascript"
+notebook: "https://examples.scribbler.live/Advanced%20JavaScript/GPU-JS.jsnb"
+embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FGPU-JS.jsnb"
+open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FGPU-JS.jsnb"
+source_site: "examples.scribbler.live"
+source_path: "Advanced JavaScript/GPU-JS.jsnb"
+related:
+- chessboard
+- closure-examples
+- closure-in-javascript
+headings: []
+crumbs:
+- name: Examples
+  url: /examples/
+- name: "Advanced JavaScript"
+  url: /examples/#advanced-javascript
+---
+
+GPU Programming with GPU.js: open it in Scribbler and run it in your browser, no setup or server.
