@@ -1,8 +1,76 @@
 {% assign pageTitle = page.title | default: site.name ~ ' ' ~ site.project.version | escape %}
 {% assign pageDescription = page.description | page.excerpt | default: site.description %}
+{% assign canonicalUrl = page.canonical | default: page.url | replace: 'index.html', '' | absolute_url %}
 
 <title>{{ pageTitle | strip_html |  escape }}</title>
 <meta name="description" content="{{ pageDescription | strip_html | normalize_whitespace | truncate: 160 | escape }}">
 
-<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-<link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="canonical" href="{{ canonicalUrl }}">
+
+<meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="Scribbler">
+<meta property="og:title" content="{{ pageTitle | strip_html | escape }}">
+<meta property="og:description" content="{{ pageDescription | strip_html | normalize_whitespace | truncate: 200 | escape }}">
+<meta property="og:url" content="{{ canonicalUrl }}">
+<meta property="og:image" content="{{ '/logo.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@scribblerlive">
+<meta name="twitter:title" content="{{ pageTitle | strip_html | escape }}">
+<meta name="twitter:description" content="{{ pageDescription | strip_html | normalize_whitespace | truncate: 200 | escape }}">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Scribbler",
+  "alternateName": "Scribbler JavaScript notebook",
+  "url": "https://scribbler.live/",
+  "description": {{ site.description | jsonify }},
+  "publisher": {
+    "@type": "Organization",
+    "name": "Scribbler",
+    "url": "https://scribbler.live/",
+    "logo": "https://scribbler.live/logo.png",
+    "sameAs": ["https://github.com/gopi-suvanam/scribbler", "https://x.com/scribblerlive"]
+  }
+}
+</script>
+
+{% if page.collection == 'posts' or page.layout == 'post' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 200 | jsonify }},
+  "url": {{ canonicalUrl | jsonify }},
+  "mainEntityOfPage": {"@type": "WebPage", "@id": {{ canonicalUrl | jsonify }}},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+  "author": {"@type": "Person", "name": {{ page.author | default: "Gopi Suvanam" | jsonify }}},
+  "publisher": {"@type": "Organization", "name": "Scribbler", "url": "https://scribbler.live/"}
+  {% if page.categories %},"keywords": {{ page.categories | join: ", " | jsonify }}{% endif %}
+}
+</script>
+{% endif %}
+
+{% if page.schema == 'SoftwareApplication' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Scribbler",
+  "alternateName": "Scribbler JavaScript notebook and compiler",
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "JavaScript notebook and online compiler",
+  "operatingSystem": "Any (runs in a web browser)",
+  "url": "https://app.scribbler.live/",
+  "description": {{ page.schema_description | default: site.description | jsonify }},
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "license": "https://github.com/gopi-suvanam/scribbler/blob/main/LICENSE",
+  "sameAs": ["https://github.com/gopi-suvanam/scribbler"],
+  "publisher": {"@type": "Organization", "name": "Scribbler", "url": "https://scribbler.live/"}
+}
+</script>
+{% endif %}

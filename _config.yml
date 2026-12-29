@@ -64,6 +64,18 @@ links:
       brand: true
       url: https://discord.com/invite/uxNSsWunwU
   footer:
+    - title: Docs
+      icon: book
+      url: /docs
+    - title: Learn
+      icon: graduation-cap
+      url: /learn/
+    - title: Examples
+      icon: code
+      url: /examples/
+    - title: Blog
+      icon: newspaper
+      url: /blog/
     - title: GitHub
       icon: github
       brand: true
@@ -124,17 +136,27 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 
-  
 exclude:
   - Gemfile
   - Gemfile.lock
   - jekyll-docs-theme.gemspec
   - LICENSE.md
   - README.md
+  - CLAUDE.md
+  - index-bkup.md
+  - Releases
+  - scribble-pad-iitb-2024
+  - _archive
   - screenshot.png
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
+
+collections:
+  examples:
+    output: true
+    permalink: /examples/:path/
 
 defaults:
   -
@@ -142,5 +164,8 @@ defaults:
       path: "_posts"
     values:
       permalink: /:year/:month/:day/:title.html
-
-
+  -
+    scope:
+      path: "_examples"
+    values:
+      layout: example

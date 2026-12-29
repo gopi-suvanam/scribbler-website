@@ -1,0 +1,31 @@
+{% if page.crumbs %}
+{% assign last = page.crumbs | last %}
+{% assign crumbs_are_self = false %}
+{% if last.name == page.title %}{% assign crumbs_are_self = true %}{% endif %}
+<nav aria-label="Breadcrumb" class="mb-3">
+    <ol class="breadcrumb bg-transparent px-0 mb-0">
+        <li class="breadcrumb-item"><a href="/">Home</a></li>
+        {% for c in page.crumbs %}
+        <li class="breadcrumb-item{% if crumbs_are_self and forloop.last %} active{% endif %}"{% if crumbs_are_self and forloop.last %} aria-current="page"{% endif %}>
+            {% if crumbs_are_self and forloop.last %}{{ c.name }}{% else %}<a href="{{ c.url }}">{{ c.name }}</a>{% endif %}
+        </li>
+        {% endfor %}
+        {% unless crumbs_are_self %}
+        <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
+        {% endunless %}
+    </ol>
+</nav>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://scribbler.live/"}
+    {%- for c in page.crumbs -%}
+    ,{"@type": "ListItem", "position": {{ forloop.index | plus: 1 }}, "name": {{ c.name | jsonify }}, "item": {{ c.url | absolute_url | jsonify }}}
+    {%- endfor -%}
+    ,{"@type": "ListItem", "position": {{ page.crumbs.size | plus: 2 }}, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
+  ]
+}
+</script>
+{% endif %}

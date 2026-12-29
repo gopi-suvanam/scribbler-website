@@ -1,0 +1,87 @@
+---
+layout: default
+---
+
+<div class="container">
+    {% include breadcrumbs.html %}
+
+    <div class="row">
+        <main class="col-md-8 layout-page__main">
+            <div class="mb-3">
+                <a class="btn btn-primary" href="{{ page.open_url }}" target="_blank" rel="noopener">Open this notebook in Scribbler</a>
+                <a class="btn btn-outline-secondary" href="{{ page.notebook }}" target="_blank" rel="noopener">Raw .jsnb file</a>
+            </div>
+
+            <div class="example-frame mb-4" style="border:1px solid #dee2e6;border-radius:6px;overflow:hidden;">
+                <iframe id="sandbox"
+                        title="{{ page.title | escape }}"
+                        src="{{ page.embed }}"
+                        style="width:100%;height:640px;border:0;display:block;"
+                        loading="lazy"
+                        allowfullscreen></iframe>
+            </div>
+
+            <section class="scope-markdown">
+                {{ content }}
+            </section>
+
+            {% if page.headings and page.headings.size > 0 %}
+            <section class="mt-4">
+                <h2 class="h5">What is inside this notebook</h2>
+                <ul>
+                    {% for h in page.headings %}
+                    <li>{{ h }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+            {% endif %}
+        </main>
+
+        <aside class="col-md-4">
+            <div class="border rounded p-3 mb-3">
+                <h2 class="h6 text-uppercase text-muted">Category</h2>
+                <p class="mb-0"><a href="/examples/#{{ page.category_slug }}">{{ page.category }}</a></p>
+            </div>
+
+            {% if page.related and page.related.size > 0 %}
+            <div class="border rounded p-3 mb-3">
+                <h2 class="h6 text-uppercase text-muted">Related examples</h2>
+                <ul class="list-unstyled mb-0">
+                    {% for slug in page.related %}
+                        {% assign ex = site.examples | where: "slug", slug | first %}
+                        {% if ex %}
+                        <li class="mb-1"><a href="{{ ex.url }}">{{ ex.title }}</a></li>
+                        {% endif %}
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <div class="border rounded p-3 mb-3">
+                <h2 class="h6 text-uppercase text-muted">Keep going</h2>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-1"><a href="/docs">Docs: features and how-to</a></li>
+                    <li class="mb-1"><a href="/learn/">JavaScript course in 10 lessons</a></li>
+                    <li class="mb-1"><a href="/examples/">All examples</a></li>
+                    <li><a href="/blog/">Articles</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any (runs in a web browser)",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "publisher": {"@type": "Organization", "name": "Scribbler", "url": "https://scribbler.live/"},
+  "isPartOf": {"@type": "WebSite", "name": "Scribbler", "url": "https://scribbler.live/"}
+}
+</script>

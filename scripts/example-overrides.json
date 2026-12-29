@@ -1,0 +1,302 @@
+{
+ "fizzbuzz-interviewseries": {
+  "title": "FizzBuzz in JavaScript"
+ },
+ "plotly-example": {
+  "title": "Charting with Plotly in JavaScript"
+ },
+ "data-science": {
+  "title": "Data Science in the Browser"
+ },
+ "di-lib-plots": {
+  "title": "Plotting with DI-Libs"
+ },
+ "black-scholes": {
+  "title": "Black-Scholes Option Pricing"
+ },
+ "black-scholes-simulation": {
+  "title": "Black-Scholes Simulation"
+ },
+ "gradient-descent": {
+  "title": "Gradient Descent in JavaScript"
+ },
+ "es6-examples": {
+  "title": "ES6 Features in JavaScript"
+ },
+ "lodash": {
+  "title": "Using Lodash in the Browser"
+ },
+ "chessboard": {
+  "title": "Build a Chessboard in HTML and JavaScript"
+ },
+ "api-testing": {
+  "title": "Testing REST APIs from a Notebook"
+ },
+ "html5-image-processing": {
+  "title": "Image Processing with HTML5 Canvas"
+ },
+ "webllm-experiments": {
+  "title": "Running LLMs in the Browser with WebLLM"
+ },
+ "summarization-transformers": {
+  "title": "Text Summarization with Transformers.js"
+ },
+ "reinforcement-learning": {
+  "title": "Reinforcement Learning with TensorFlow.js"
+ },
+ "tensorflow-ml-example": {
+  "title": "Machine Learning with TensorFlow.js"
+ },
+ "decentralized-ml-model-storage": {
+  "title": "Train a Model with Brain.js and Store It"
+ },
+ "decision-trees": {
+  "title": "Decision Trees in JavaScript"
+ },
+ "unit-testing": {
+  "title": "Unit Testing in a Notebook"
+ },
+ "top-level-await": {
+  "title": "Top-Level Await"
+ },
+ "gpu-js": {
+  "title": "GPU Programming with GPU.js"
+ },
+ "google-analytics-dashboards": {
+  "title": "Google Analytics Dashboard"
+ },
+ "csv-analysis-example": {
+  "title": "Analyse a CSV File in JavaScript"
+ },
+ "const-vs-objectfreeze": {
+  "title": "const vs Object.freeze()"
+ },
+ "error-object": {
+  "title": "The Error Object in JavaScript"
+ },
+ "weakmap-weakset-example": {
+  "title": "Map, Set, WeakMap and WeakSet"
+ },
+ "ai-xr-examples": {
+  "title": "AI in XR: EmotiCam"
+ },
+ "webxr-example": {
+  "title": "WebXR in the Browser"
+ },
+ "python-in-browser": {
+  "title": "Python in the Browser with Pyodide"
+ },
+ "closure-examples": {
+  "title": "Closure Examples in JavaScript"
+ },
+ "array-destructuring": {
+  "title": "Array Destructuring in JavaScript"
+ },
+ "case-conversion": {
+  "title": "String Case Conversion in JavaScript"
+ },
+ "crud-operations-arrays": {
+  "title": "CRUD Operations on Arrays"
+ },
+ "anagrams-in-strings": {
+  "title": "Checking for Anagrams"
+ },
+ "10-one-liners": {
+  "title": "10 JavaScript One-Liners"
+ },
+ "generators-vs-iterators": {
+  "title": "Generators vs Iterators"
+ },
+ "tensorflow-pretrained": {
+  "title": "Pretrained TensorFlow Models in the Browser"
+ },
+ "optimizing-code": {
+  "title": "Optimizing JavaScript Code"
+ },
+ "lazy-evaluation": {
+  "title": "Lazy Evaluation in JavaScript"
+ },
+ "amm-simulation": {
+  "title": "Automated Market Making Simulation"
+ },
+ "financial-computations": {
+  "title": "Financial Functions in JavaScript"
+ },
+ "financial-risk-management": {
+  "title": "Financial Risk Calculations"
+ },
+ "sorting-arrays-in-javascript": {
+  "title": "Sorting Arrays in JavaScript"
+ },
+ "underscore-js": {
+  "title": "Using Underscore.js"
+ },
+ "design-patterns": {
+  "title": "Design Patterns in JavaScript"
+ },
+ "spectral-analysis": {
+  "title": "Spectral Analysis"
+ },
+ "statistical-analysis": {
+  "title": "Statistical Analysis in JavaScript"
+ },
+ "sugarscape": {
+  "title": "Sugarscape Agent-Based Model"
+ },
+ "svg-vs-canvas": {
+  "title": "SVG vs Canvas"
+ },
+ "spread-vs-rest": {
+  "title": "Spread vs Rest"
+ },
+ "palindrom": {
+  "title": "Palindrome Check in JavaScript"
+ },
+ "reversestring-interviewseries": {
+  "title": "Reverse a String"
+ },
+ "nan-js": {
+  "title": "NaN in JavaScript"
+ },
+ "object-keys-example": {
+  "title": "Object.keys() Examples"
+ },
+ "string-methods-pt-1": {
+  "title": "String Methods, Part 1"
+ },
+ "string-methods-pt-2": {
+  "title": "String Methods, Part 2"
+ },
+ "this-keyword-examples": {
+  "title": "this in JavaScript"
+ },
+ "promise-examples": {
+  "title": "Promises in JavaScript"
+ },
+ "in-operator-examples": {
+  "title": "The in Operator"
+ },
+ "fluid-dynamics-cfd": {
+  "title": "Interactive Fluid Simulation (CFD)"
+ },
+ "alternating-sequence": {
+  "title": "Alternating Sequence: Mercator Series"
+ },
+ "arrays-includes-examples": {
+  "title": "Array.includes() Examples"
+ },
+ "arrays-every-function": {
+  "title": "Array.every() Examples"
+ },
+ "find-element-in-array-examples": {
+  "title": "Finding an Element in an Array"
+ },
+ "functions-default-parameters": {
+  "title": "Functions with Default Parameters"
+ },
+ "particle-js": {
+  "title": "Particle Effects with particles.js"
+ },
+ "remove-duplicates-from-arrays-maiq": {
+  "title": "Remove Duplicates from an Array"
+ },
+ "settimeout-vs-setinterval": {
+  "title": "setTimeout vs setInterval"
+ },
+ "object-fromentries-function": {
+  "title": "Object.fromEntries()"
+ },
+ "json-stringify-example": {
+  "title": "JSON.stringify Examples"
+ },
+ "maximum-in-array": {
+  "title": "Maximum in an Array"
+ },
+ "regex": {
+  "title": "Regular Expressions in JavaScript"
+ },
+ "regex-text-manipulation": {
+  "title": "Regex for Text Manipulation"
+ },
+ "type-casting-examples": {
+  "title": "Type Casting in JavaScript"
+ },
+ "split-slice-join-examples": {
+  "title": "split, slice and join"
+ },
+ "search-methods": {
+  "title": "String Search Methods"
+ },
+ "time-series": {
+  "title": "Time Series Analysis"
+ },
+ "photo-booth": {
+  "title": "Photo Booth: Random Photo Filters"
+ },
+ "ethereum-metamask": {
+  "title": "Ethereum and MetaMask"
+ },
+ "ipfs-in-browser": {
+  "title": "IPFS in the Browser"
+ },
+ "webtorrent-example": {
+  "title": "WebTorrent in the Browser"
+ },
+ "agent-based-models": {
+  "title": "Agent-Based Models"
+ },
+ "phsyics-visualization": {
+  "title": "Computational Physics Visualization"
+ },
+ "leaflet-js-maps-example": {
+  "title": "Interactive Maps with Leaflet.js"
+ },
+ "web-audio-api": {
+  "title": "Web Audio API"
+ },
+ "image-libraries": {
+  "title": "Image Processing Libraries"
+ },
+ "parallel-js-examples": {
+  "title": "Parallel Computing with Parallel.js"
+ },
+ "simple-input-output-example": {
+  "title": "Simple Input and Output"
+ },
+ "es-6-libraries-in-scribbler": {
+  "title": "ES6 Modules in a Notebook"
+ },
+ "css-manipulation": {
+  "title": "CSS Manipulation from JavaScript"
+ },
+ "template-literals": {
+  "title": "Template Literals"
+ },
+ "arrow-functions": {
+  "title": "Arrow Functions in JavaScript"
+ },
+ "let-and-const": {
+  "title": "let and const"
+ },
+ "destructuring-assignment": {
+  "title": "Destructuring Assignment"
+ },
+ "module-dynamic-import": {
+  "title": "Dynamic Module Import"
+ },
+ "moment-js-examples": {
+  "title": "Moment.js Examples"
+ },
+ "tailwind-css": {
+  "title": "Tailwind CSS in a Notebook"
+ },
+ "fetch-example": {
+  "title": "Fetching Data with fetch()"
+ },
+ "spread-and-rest": {
+  "title": "Spread and Rest Operators"
+ },
+ "array-functions": {
+  "title": "Array Functions and Functional Programming"
+ }
+}
