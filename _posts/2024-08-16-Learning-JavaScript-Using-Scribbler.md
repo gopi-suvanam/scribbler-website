@@ -82,3 +82,8 @@ Let’s walk through a basic example to demonstrate how Scribbler can be used fo
 This simple project illustrates how Scribbler’s features—interactivity, DOM access, and ease of use—make it an excellent platform for learning JavaScript. Beginners can see the results of their code instantly, manipulate HTML elements, and share their work with peers, all within a single, user-friendly environment. Whether you’re a complete beginner or looking to sharpen your skills, Scribbler provides the tools and resources you need to succeed in your JavaScript learning journey.
 
 Start coding with Scribbler today and discover how it can transform the way you learn and practice JavaScript.
+
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [JavaScript notebook](/javascript-notebook.html)

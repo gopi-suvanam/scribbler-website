@@ -226,3 +226,7 @@ And the developer tools that embrace this shift will define the next decade.
 Let’s build the future of programming —
 **open, local, shareable, and ridiculously accessible.**
 
+## Related
+
+- [AI in the browser](/ai-in-browser.html)
+- [Run a language model in the browser](/run-llm-in-browser.html)

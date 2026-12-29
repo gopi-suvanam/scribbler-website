@@ -76,3 +76,7 @@ JavaScript is a powerful and dynamic programming language that has become an ess
 More important the features of the language, JavaScript is great because of the philosophy it embed: Programming should be easy and code should be accessible to everyone.
 
 You can easily experiment in JavaScript using [Scribbler](https://app.scribbler.live/#./examples/Hello-world.jsnb).
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

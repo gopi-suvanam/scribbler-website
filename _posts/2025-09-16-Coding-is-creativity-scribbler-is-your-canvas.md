@@ -47,3 +47,7 @@ Scribbler is built with that belief: **coding is creating, and every creator des
 
 👉 Try it. Share it. Paint with code.
 Your canvas is waiting at **[Scribbler.live](https://app.scribbler.live)**.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

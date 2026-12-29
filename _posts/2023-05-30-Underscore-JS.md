@@ -416,3 +416,7 @@ Here are some online resources where you can learn more about utility libraries 
 
 
 By exploring these resources, you can deepen your understanding of utility libraries in JavaScript, learn best practices, and stay updated with the latest developments and use cases.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

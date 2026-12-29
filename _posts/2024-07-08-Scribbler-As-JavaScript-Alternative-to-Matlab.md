@@ -248,3 +248,7 @@ Scribbler is a versatile JavaScript notebook tool designed to enhance interactiv
 
 
 Scribbler’s integration with JavaScript libraries, ease of use, and collaborative features make it a powerful tool for a wide range of applications. Whether in education, research, finance, web development, or environmental science, Scribbler provides the flexibility and functionality needed to tackle complex problems and deliver interactive, real-time solutions. Its browser-based nature and cost-effectiveness further enhance its appeal, making it an invaluable tool for modern computational tasks.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

@@ -399,3 +399,7 @@ Here are some useful resources for learning and using Lodash:
    - **Link**: [Lodash Cheatsheet](https://devhints.io/lodash)
 
 These resources should help you get started with Lodash and deepen your understanding of how to use this powerful utility library effectively.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

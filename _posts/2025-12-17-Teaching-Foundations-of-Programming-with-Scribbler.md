@@ -80,3 +80,7 @@ Teaching the foundations of programming is about more than introducing syntax. I
 In a world of increasingly complex tools and abstractions, there is immense value in returning to simplicity for education. Scribbler does not replace advanced development tools; it complements them by providing a space where foundational learning can thrive.
 
 For educators and institutions looking to improve how programming is taught, the question is no longer whether students need powerful tools, but whether they first need accessible ones. Scribbler was built for that first step.
+
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)

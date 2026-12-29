@@ -306,3 +306,6 @@ In the education sector, RL is used to create adaptive learning systems that pro
 
 Reinforcement Learning has a wide range of applications across various industries, making it a powerful tool for solving complex problems and optimizing decision-making processes. As research and development in RL continue to advance, we can expect to see even more innovative and impactful applications in the future.
 
+## Related
+
+- [AI in the browser](/ai-in-browser.html)

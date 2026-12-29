@@ -106,3 +106,7 @@ For developers looking for a **lightweight, flexible, and powerful** JavaScript 
 **Conclusion**
 
 Each of the top online JavaScript compilers serves a valuable role in the development ecosystem. However, when it comes to **rapid prototyping, scientific computation, extensibility with ES6 libraries, and decentralized computing**, Scribbler’s **simplicity and power** give it a clear edge. Whether you’re a data scientist, developer, or educator, Scribbler’s unique features provide the right environment for next-generation JavaScript development.
+
+## Related
+
+- [Online JavaScript compiler](/online-javascript-compiler.html)

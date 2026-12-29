@@ -459,6 +459,6 @@ Here are the links to the resources for each library or approach mentioned:
 
 These resources provide comprehensive documentation, examples, and additional information to help you implement lazy evaluation in your JavaScript applications.
 
+## Related
 
-
-
+- [JavaScript notebook](/javascript-notebook.html)

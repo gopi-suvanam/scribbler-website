@@ -76,3 +76,6 @@ So if you're tired of the weight, and looking to fall in love with JavaScript al
 
 🔗 [Start coding now](https://app.scribbler.live)
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

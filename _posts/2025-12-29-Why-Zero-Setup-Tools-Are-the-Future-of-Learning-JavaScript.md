@@ -82,3 +82,8 @@ The future of JavaScript education is not about adding more tools or abstraction
 Zero-setup tools like Scribbler are not a shortcut; they are a return to first principles. They prioritize thinking over configuration, understanding over tooling, and learning over logistics.
 
 As more educators and learners recognize this, zero-setup experiences will become the default — not because they are simpler, but because they are better suited to how people learn.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)

@@ -173,6 +173,6 @@ In this example:
 - We define an asynchronous function `processData` using the `async` keyword. Inside this function, we use `await` to wait for the promise returned by `fetchData` to resolve.
 - If the promise is resolved successfully, we handle the resolved data in the `try` block. If an error occurs during the asynchronous operation, it is caught and handled in the `catch` block.
 
+## Related
 
-
-
+- [JavaScript notebook](/javascript-notebook.html)

@@ -321,5 +321,6 @@ Here are some key JavaScript libraries for combining **Extended Reality (XR)** a
 
 By combining these XR and AI libraries, you can build immersive and intelligent experiences that are interactive and adaptable based on real-time data.
 
+## Related
 
-
+- [AI in the browser](/ai-in-browser.html)

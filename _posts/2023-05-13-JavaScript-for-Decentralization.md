@@ -20,5 +20,6 @@ JavaScript is also important for decentralization because it can be used to buil
 
 Overall, Nodeless JavaScript is a powerful tool for building web applications that can run directly in the client's browser, without the need for a dedicated server. It enables developers to create powerful, responsive applications that can run on any device with a web browser, and can be used to build everything from simple web pages to complex, scalable, decentralized applications.
 
+## Related
 
-
+- [JavaScript notebook](/javascript-notebook.html)

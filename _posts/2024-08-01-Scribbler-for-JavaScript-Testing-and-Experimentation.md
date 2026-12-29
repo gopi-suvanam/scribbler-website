@@ -220,4 +220,6 @@ To push changes to GitHub, you'll need an authentication key, which is typically
 
 Documentation is an integral part of any development process, and Scribbler supports this through HTML cells. You can write comprehensive documentation alongside your code in these cells, which can include text, images, links, and more. This feature is invaluable for explaining the purpose of your code, describing the testing scenarios, or providing context for your experiments. By combining code and documentation in one place, Scribbler helps in maintaining clear and accessible project documentation, making it easier for others to understand and use your work.
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

@@ -112,3 +112,6 @@ Modern browsers + Scribbler give you the shortest path from idea → working pro
 
 Start small. Build in the browser. Skip the unnecessary complexity — until you *really* need it.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

@@ -119,3 +119,6 @@ TypeScript doesn’t protect you from bad code — it just lets you write it in 
 
 Write better JavaScript instead.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

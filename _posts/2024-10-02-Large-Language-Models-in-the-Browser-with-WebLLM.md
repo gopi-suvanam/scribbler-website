@@ -115,3 +115,7 @@ WebLLM makes it incredibly easy to run large language models in the browser, wit
 - **Streaming Support**: Real-time response generation adds interactivity to your application.
 - **OpenAI-style Interface**: WebLLM supports familiar chat APIs, making it easy to integrate into existing projects.
 
+## Related
+
+- [Run a language model in the browser](/run-llm-in-browser.html)
+- [AI in the browser](/ai-in-browser.html)

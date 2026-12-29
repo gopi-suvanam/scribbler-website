@@ -405,3 +405,7 @@ JavaScript design patterns find extensive application in various domains, includ
 - *Server-Side Programming:* Patterns like the Singleton Pattern and Factory Pattern are utilized in server-side frameworks like Node.js for managing resources and handling requests efficiently.
 
 The code examples above demonstrate how each design pattern can be implemented in JavaScript to solve common software design challenges. You can experiment with some of these design patterns here: [JavaScript Notebook for Design Patterns](https://app.scribbler.live#./examples/Design-Patterns.jsnb)
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

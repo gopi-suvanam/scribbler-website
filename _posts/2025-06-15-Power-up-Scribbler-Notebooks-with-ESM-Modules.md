@@ -210,3 +210,7 @@ No need to wrap this in `async` functions—thanks to module-level top-level `aw
   [`https://esm.sh/file-saver`](https://esm.sh/react-dom)
 
 The `//> module` feature transforms Scribbler from a JavaScript scratchpad into a powerful, modular, web-native notebook environment. With seamless ESM integration, you’re no longer limited by what’s built-in—you can bring in the full power of modern JavaScript tooling, directly from the browser.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

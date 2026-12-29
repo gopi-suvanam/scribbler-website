@@ -103,3 +103,7 @@ That being said, it's important to note that modern JavaScript engines are highl
 In general, you should focus on writing clean, readable code that is easy to understand and maintain, and only optimize for performance when it's necessary. If you find that performance is becoming an issue, you can always use a performance profiling tool to identify the bottleneck in your code and optimize accordingly.
 
 For more details of performance please check this notebook : [https://app.scribbler.live/#./examples/Timing-experiment.jsnb](https://app.scribbler.live/?jsnb=./examples/Timing-experiment.jsnb). In this notebook the method "reduce" works significantly better than the for-loop.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

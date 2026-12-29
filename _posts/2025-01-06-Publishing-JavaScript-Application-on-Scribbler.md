@@ -33,3 +33,7 @@ Congratulations! You've successfully published your Scribbler notebook. You can 
 - Share your notebook with the Scribbler community and get feedback
 
 By following these steps, you can create, collaborate, and publish awesome notebooks that showcase your creativity and skills. Why wait? Start building.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

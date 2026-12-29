@@ -366,4 +366,6 @@ Here are some alternatives to Underscore.js and Lodash, along with links to thei
    
 These alternatives offer various features and focus areas, such as functional programming, immutability, reactive programming, and date manipulation, catering to different project requirements and preferences.
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

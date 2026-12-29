@@ -194,3 +194,6 @@ By mastering these functions, you can perform efficient calculations in your Jav
 
 Whether you're working with basic arithmetic, trigonometry, logarithms, or random numbers, these built-in functions help save time and improve the accuracy of your code.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

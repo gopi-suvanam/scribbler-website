@@ -192,3 +192,6 @@ They made it necessary.
 
 That’s where Scribbler fits — and why it matters.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

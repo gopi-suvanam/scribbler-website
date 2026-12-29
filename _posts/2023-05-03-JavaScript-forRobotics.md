@@ -104,5 +104,6 @@ In this example, we define a simple robot with a motor and an LED connected to a
 
 This is just a simple example, but Cylon.js can be used to control a wide range of robots and devices. With Cylon.js, you can control motors, servos, sensors, and other devices using a simple and intuitive API.
 
+## Related
 
-
+- [JavaScript notebook](/javascript-notebook.html)

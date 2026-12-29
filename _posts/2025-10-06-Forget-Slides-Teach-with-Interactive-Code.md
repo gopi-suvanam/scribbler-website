@@ -59,3 +59,6 @@ Interactive notebooks like Scribbler are not just tools—they’re a paradigm s
 
 **Forget slides. Teach with interactive code. Teach with Scribbler.**
 
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)

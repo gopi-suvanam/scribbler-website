@@ -409,7 +409,6 @@ Serialization is a powerful tool for data storage, transmission, and interoperab
 6. **Schema Evolution:**
    - Plan for schema evolution by designing your data structures and serialization logic to handle changes gracefully. This includes adding new fields, removing old ones, and changing data types.
 
+## Related
 
-
-
-
+- [JavaScript notebook](/javascript-notebook.html)

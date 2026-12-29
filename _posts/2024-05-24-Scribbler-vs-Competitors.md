@@ -178,3 +178,8 @@ Scribbler's simplicity makes it suitable for several specific use cases:
 ## Conclusion
 
 Each notebook tool has its own strengths and weaknesses, and the choice ultimately depends on your specific requirements and preferences. Scribbler offers a lightweight and flexible environment for JavaScript and HTML-based coding and analysis, while competitors like Jupyter Notebook and Google Colab provide broader language support and deeper integrations with other tools and services. Consider your workflow, collaboration needs, and desired features when selecting the right notebook tool for your projects. Try now here: [Scribbler JavaScript Notebook](https://app.scribbler.live).
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)
+- [Online JavaScript compiler](/online-javascript-compiler.html)

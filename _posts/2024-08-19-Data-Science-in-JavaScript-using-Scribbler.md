@@ -195,4 +195,6 @@ model.fit(xs, ys, {epochs: 500}).then(() => {
 
 This example demonstrates how Scribbler, combined with TensorFlow.js, can make machine learning in the browser accessible, interactive, and efficient, providing a robust platform for experimentation and learning.
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

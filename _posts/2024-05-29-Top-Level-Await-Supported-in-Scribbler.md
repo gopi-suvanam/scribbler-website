@@ -139,3 +139,6 @@ More about Dhruv:
 [Linkedin Profile](https://www.linkedin.com/in/dhruv-chaturvedi-a01610283/)
 [Github Profile](https://github.com/DH-ai)
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

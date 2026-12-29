@@ -143,3 +143,8 @@ Check these notebooks at final outputs:
 
 
 With this setup, you can quickly generate AI-driven images directly from your browser. This tutorial showcases Web Stable Diffusion's flexibility, allowing prompt and model adjustments for experimentation. Enjoy exploring the power of AI image generation on the web!
+
+## Related
+
+- [AI in the browser](/ai-in-browser.html)
+- [WebGPU examples](/webgpu-examples.html)

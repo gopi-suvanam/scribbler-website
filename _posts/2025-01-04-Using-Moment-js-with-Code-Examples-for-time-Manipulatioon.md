@@ -184,3 +184,7 @@ We still recommend using Moment.js because of its features. But you can try alte
    A small library (16KB) for working with time zones and dates. It's simple and designed for browser environments.
 
 Each of these libraries has its unique strengths, and the choice depends on your project’s requirements, such as file size, feature set, or mutability support.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

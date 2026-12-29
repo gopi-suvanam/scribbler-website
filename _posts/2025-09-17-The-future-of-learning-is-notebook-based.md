@@ -145,3 +145,8 @@ Resources:
 [1]: ["Scribbler - JavaScript Notebook, Online Compiler and Editor"](https://scribbler.live/)
 [2]: ["Free JavaScript Tutorial - A Course for Beginners"](https://scribbler.live/learn/javascript-tutorial-beginners/)
 [3]: ["Start coding and learning right away using Scribbler (No login required)"](https://app.scribbler.live/)
+
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [Online JavaScript compiler](/online-javascript-compiler.html)

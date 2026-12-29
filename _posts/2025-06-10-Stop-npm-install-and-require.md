@@ -140,3 +140,6 @@ It’s 2025. We’re building apps that run at the edge, deploy in milliseconds,
 
 Your future self — and your CI/CD pipeline — will thank you.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)
