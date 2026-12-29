@@ -9,7 +9,7 @@
  "jsnbversion": "v0.1",
  "cells": [
   {
-   "code": "//>md\n# Llama 3.2 1B, running on your GPU\n\nThis notebook loads a 1B parameter model into the page with WebLLM and runs it on WebGPU. The first run downloads about 0.7 GB of weights and caches them, so the second run is local and instant.\n\nThe cells run in order. Nothing is sent anywhere: the prompt and the answer stay in the browser.",
+   "code": "//>md\n# Llama 3.2 1B, running on your GPU\n\nThis notebook loads a 1B parameter model into the page with WebLLM and runs it on WebGPU. The first run downloads about 0.7 GB of weights and caches them, so the second run is local and instant.\n\nPress Run to start. The cells run in order. Nothing is sent anywhere: the prompt and the answer stay in the browser.",
    "status": "",
    "output": "",
    "type": "html"
@@ -46,5 +46,5 @@
   }
  ],
  "source": "https://github.com/gopi-suvanam/scribbler",
- "run_on_load": true
+ "run_on_load": false
 }

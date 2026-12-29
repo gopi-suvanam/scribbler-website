@@ -38,11 +38,11 @@ None of these numbers are a bug. They are the reason browser LLMs are good for p
 
 ## The notebook
 
-This runs a 1B model locally, about 1 GB of weights on the first run. Give it a minute, then it is cached and the next run is instant.
+This runs a 1B model locally. Press Run and it downloads about 0.7 GB of weights the first time; give it a minute, then it is cached and the next run is instant.
 
 <iframe id="sandbox" title="WebLLM notebook" src="https://app.scribbler.live/sandbox.html#https://scribbler.live/notebooks/webllm-1b.jsnb" style="width:100%;height:560px;border:1px solid #dee2e6;border-radius:6px;" loading="lazy"></iframe>
 
-<p class="mt-2">This one loads Llama 3.2 1B, about 1 GB. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open it in the editor</a>, or try <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">the 3B notebook</a> if you have the memory for it.</p>
+<p class="mt-2">This one loads Llama 3.2 1B, about 0.7 GB. <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fscribbler.live%2Fnotebooks%2Fwebllm-1b.jsnb">Open it in the editor</a>, or try <a href="https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FWebLLM-Experiments.jsnb">the 3B notebook</a> if you have the memory for it.</p>
 
 ## Writing it yourself
 
@@ -74,7 +74,7 @@ If you need a hosted model instead, the [OpenAI](/2025/08/08/Using-OpenAI-APIs-i
 
 ## Questions
 
-**Which models can I run?** Anything WebLLM supports: Llama 3.2 in 1B and 3B, Phi, Gemma and a few others, in quantised builds. This page uses the 1B at about 1 GB; the 3B is about 2.2 GB.
+**Which models can I run?** Anything WebLLM supports: Llama 3.2 in 1B and 3B, Phi, Gemma and a few others, in quantised builds. This page uses the 1B at about 0.7 GB; the 3B is about 2.2 GB.
 
 **Is anything sent to a server?** The model download is a normal HTTPS fetch from a CDN. The prompts and answers never leave the tab.
 
