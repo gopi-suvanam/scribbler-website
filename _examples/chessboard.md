@@ -9,7 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FChessboard.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Advanced JavaScript/Chessboard.jsnb"
-last_modified_at: 2026-03-25
+last_modified_at: 2025-01-07
 related:
 - closure-examples
 - closure-in-javascript

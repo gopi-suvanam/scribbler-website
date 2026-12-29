@@ -9,7 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FType-Casting-Examples.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Basic JavaScript/Type-Casting-Examples.jsnb"
-last_modified_at: 2026-03-25
+last_modified_at: 2024-11-16
 related:
 - array-functions
 - arrays-every-function

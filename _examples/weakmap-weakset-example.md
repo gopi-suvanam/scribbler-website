@@ -9,7 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FWeakMap%26WeakSet-Example.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "WeakMap&WeakSet-Example.jsnb"
-last_modified_at: 2026-03-25
+last_modified_at: 2024-09-08
 related:
 - 10-one-liners
 - csv-analysis-example

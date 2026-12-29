@@ -9,7 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FDecision-Trees.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "AI-DataScience/Decision-Trees.jsnb"
-last_modified_at: 2026-03-25
+last_modified_at: 2025-02-12
 related:
 - ai-xr-examples
 - plotly-example

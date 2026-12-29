@@ -9,7 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FSplit-Slice-Join-Examples.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Split-Slice-Join-Examples.jsnb"
-last_modified_at: 2026-03-25
+last_modified_at: 2024-12-16
 related:
 - 10-one-liners
 - csv-analysis-example
