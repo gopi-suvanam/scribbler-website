@@ -5,7 +5,7 @@ layout: example
 category: "AI and data science"
 category_slug: "ai-and-data-science"
 notebook: "https://examples.scribbler.live/AI-DataScience/Tensorflow-ML-Example.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FTensorflow-ML-Example.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/Tensorflow-ML-Example.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FTensorflow-ML-Example.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "AI-DataScience/Tensorflow-ML-Example.jsnb"

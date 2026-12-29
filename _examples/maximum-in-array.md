@@ -5,7 +5,7 @@ layout: example
 category: "JavaScript basics"
 category_slug: "javascript-basics"
 notebook: "https://examples.scribbler.live/Basic%20JavaScript/Maximum-In-Array.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FMaximum-In-Array.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Basic%20JavaScript/Maximum-In-Array.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FBasic%2520JavaScript%2FMaximum-In-Array.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Basic JavaScript/Maximum-In-Array.jsnb"

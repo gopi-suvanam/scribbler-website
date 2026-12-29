@@ -5,7 +5,7 @@ layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"
 notebook: "https://examples.scribbler.live/Scientific%20Computation/Alternating-Sequence.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FAlternating-Sequence.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Scientific%20Computation/Alternating-Sequence.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FAlternating-Sequence.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Scientific Computation/Alternating-Sequence.jsnb"

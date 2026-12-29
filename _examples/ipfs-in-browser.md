@@ -5,7 +5,7 @@ layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
 notebook: "https://examples.scribbler.live/Libraries-APIs/IPFS-in-Browser.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FLibraries-APIs%2FIPFS-in-Browser.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Libraries-APIs/IPFS-in-Browser.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FLibraries-APIs%2FIPFS-in-Browser.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Libraries-APIs/IPFS-in-Browser.jsnb"

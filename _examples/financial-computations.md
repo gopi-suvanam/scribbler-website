@@ -5,7 +5,7 @@ layout: example
 category: "Finance"
 category_slug: "finance"
 notebook: "https://examples.scribbler.live/Finance/Financial-Computations.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FFinancial-Computations.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Finance/Financial-Computations.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FFinancial-Computations.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Finance/Financial-Computations.jsnb"

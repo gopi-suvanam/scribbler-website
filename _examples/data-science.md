@@ -5,7 +5,7 @@ layout: example
 category: "AI and data science"
 category_slug: "ai-and-data-science"
 notebook: "https://examples.scribbler.live/AI-DataScience/Data-Science.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FData-Science.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/AI-DataScience/Data-Science.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAI-DataScience%2FData-Science.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "AI-DataScience/Data-Science.jsnb"

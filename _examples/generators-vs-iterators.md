@@ -5,7 +5,7 @@ layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
 notebook: "https://examples.scribbler.live/Advanced%20JavaScript/Generators-Vs-Iterators.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FGenerators-Vs-Iterators.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Advanced%20JavaScript/Generators-Vs-Iterators.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FGenerators-Vs-Iterators.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Advanced JavaScript/Generators-Vs-Iterators.jsnb"

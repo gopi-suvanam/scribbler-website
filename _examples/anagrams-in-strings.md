@@ -5,7 +5,7 @@ layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
 notebook: "https://examples.scribbler.live/Anagrams-In-Strings.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAnagrams-In-Strings.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Anagrams-In-Strings.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAnagrams-In-Strings.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Anagrams-In-Strings.jsnb"

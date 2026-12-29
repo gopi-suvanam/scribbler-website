@@ -5,7 +5,7 @@ layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
 notebook: "https://examples.scribbler.live/Advanced%20JavaScript/Closure-in-JavaScript.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FClosure-in-JavaScript.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Advanced%20JavaScript/Closure-in-JavaScript.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FAdvanced%2520JavaScript%2FClosure-in-JavaScript.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Advanced JavaScript/Closure-in-JavaScript.jsnb"

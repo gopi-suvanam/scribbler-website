@@ -5,7 +5,7 @@ layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
 notebook: "https://examples.scribbler.live/CRUD-Operations-Arrays.jsnb"
-embed: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FCRUD-Operations-Arrays.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/CRUD-Operations-Arrays.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FCRUD-Operations-Arrays.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "CRUD-Operations-Arrays.jsnb"
