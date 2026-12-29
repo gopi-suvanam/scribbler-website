@@ -216,7 +216,7 @@ Scribbler is a versatile JavaScript notebook tool designed to enhance interactiv
 - **Data Analysis**: Researchers can use Scribbler for analyzing experimental data, performing statistical tests, and visualizing complex datasets. This facilitates the exploration and interpretation of research findings.
 - **Collaborative Research**: Scribbler’s real-time collaboration features enable researchers from different locations to work together on the same notebook, share insights, and collectively advance their projects.
 
-#### 5. **[Financial Analysis](https://scribbler.live/categories/Financial)**
+#### 5. **[Financial Analysis](https://scribbler.live/categories/Financial.html)**
 
 - **Algorithmic Trading**: Financial analysts can use Scribbler to develop and backtest trading algorithms. JavaScript libraries for financial computations, such as math.js and finance.js, can be utilized to perform complex calculations and analysis.
 - **Portfolio Management**: Scribbler can assist in portfolio management by analyzing historical data, calculating risk metrics, and optimizing asset allocation using advanced mathematical models.
