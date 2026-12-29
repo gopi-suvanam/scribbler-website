@@ -5,7 +5,7 @@ layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"
 notebook: "https://examples.scribbler.live/Scientific%20Computation/Eigen-Decomposition.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FEigen-Decomposition.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Scientific%20Computation/Eigen-Decomposition.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FEigen-Decomposition.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Scientific Computation/Eigen-Decomposition.jsnb"

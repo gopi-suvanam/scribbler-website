@@ -5,7 +5,7 @@ layout: example
 category: "Finance"
 category_slug: "finance"
 notebook: "https://examples.scribbler.live/Finance/AMM-Simulation.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FAMM-Simulation.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Finance/AMM-Simulation.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FFinance%2FAMM-Simulation.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Finance/AMM-Simulation.jsnb"

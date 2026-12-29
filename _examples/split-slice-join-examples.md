@@ -5,7 +5,7 @@ layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
 notebook: "https://examples.scribbler.live/Split-Slice-Join-Examples.jsnb"
-embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FSplit-Slice-Join-Examples.jsnb"
+embed: "https://app.scribbler.live/sandbox.html#https://examples.scribbler.live/Split-Slice-Join-Examples.jsnb"
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FSplit-Slice-Join-Examples.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Split-Slice-Join-Examples.jsnb"
