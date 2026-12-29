@@ -3,7 +3,7 @@
   (blog, docs, samples, tutorials, etc.)
   Index page uses Tailwind CSS directly.
 ========================================*/
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import url("fonts.css");
 
 :root {
   --brand: #fede02;
