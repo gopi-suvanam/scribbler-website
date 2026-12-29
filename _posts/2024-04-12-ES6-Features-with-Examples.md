@@ -1596,3 +1596,7 @@ In modern JavaScript development, several key features introduced in ECMAScript 
 9. **Modules**: Modules enable better code organization and encapsulation, allowing for the export and import of functionalities across different files. This modular approach facilitates code reuse, maintainability, and optimization through modern tooling.
 
 By mastering these features, developers can write modern, efficient, and maintainable JavaScript code. Each feature addresses specific pain points encountered in previous versions of JavaScript, contributing to a more robust and developer-friendly language. Leveraging these features effectively can lead to better code organization, clearer syntax, and ultimately, a more productive development experience.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

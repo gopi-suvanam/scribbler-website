@@ -143,7 +143,7 @@ const model = tf.sequential();
 
 This model uses a combination of convolutional and recurrent layers to extract image features and generate captions. The convolutional layers extract features from the input images, and the recurrent layers generate captions based on these features. The model is trained on a dataset of image-caption pairs using the trainOnBatch method, which updates the model weights based on a batch of input-output pairs. The model is compiled with a custom loss function that penalizes overfitting and encourages the model to generate accurate captions.
 
+## Related
 
-
-
-
+- [TensorFlow.js examples](/tensorflow-js-examples.html)
+- [AI in the browser](/ai-in-browser.html)

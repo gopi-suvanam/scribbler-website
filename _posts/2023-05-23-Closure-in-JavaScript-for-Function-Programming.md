@@ -450,7 +450,6 @@ console.log(curriedAdd(1, 2, 3)); // 6
 
 Closures in JavaScript are a versatile and powerful feature, enabling various advanced programming techniques and design patterns. From data privacy and function factories to memoization and currying, closures provide a robust toolset for developers to write clean, efficient, and maintainable code. Understanding and mastering closures unlocks the full potential of JavaScript as a functional programming language.
 
+## Related
 
-
-
-
+- [JavaScript notebook](/javascript-notebook.html)

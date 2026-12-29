@@ -120,7 +120,7 @@ This code uses scikit-js, a JavaScript implementation of scikit-learn, to perfor
 
 This is just a simple example, but scikit-learn provides many other machine learning models and tools for a wide range of tasks such as regression, clustering, and more.
 
+## Related
 
-
-
-
+- [AI in the browser](/ai-in-browser.html)
+- [TensorFlow.js examples](/tensorflow-js-examples.html)

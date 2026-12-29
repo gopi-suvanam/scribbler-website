@@ -143,3 +143,7 @@ mocha.run();
 Scribbler provides a flexible and interactive environment for unit testing web applications. By leveraging CDNs to load Mocha and Chai, we can quickly set up a testing environment without the need for npm. This approach is perfect for quick prototypes, demonstrations, or educational purposes. 
 
 Scribbler's ability to integrate HTML and JavaScript in a single document, combined with its dynamic loading of libraries, makes it a powerful tool for web developers and educators alike. Give it a try and see how it can simplify your testing workflows! Experiment using this notebook: [Unit Testing Notebook](https://app.scribbler.live/?jsnb=github:gopi-suvanam/scribbler-examples/Unit-Testing.jsnb).
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

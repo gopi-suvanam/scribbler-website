@@ -165,4 +165,6 @@ Choosing between `Map`, `Set`, `WeakMap`, and `WeakSet` depends on your use case
 
 Understanding the trade-offs between performance and memory management will help you optimize your JavaScript applications for both speed and efficiency.
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

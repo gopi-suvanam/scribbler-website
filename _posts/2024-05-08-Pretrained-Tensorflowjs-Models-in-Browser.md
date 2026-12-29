@@ -236,3 +236,8 @@ Please note that the availability of these models may change over time, and you 
 Whether it's building custom models, training them with user-generated data, or deploying them for real-time inference, TensorFlow.js opens up a world of possibilities for intelligent web development.
 
 So, why wait? Dive into the world of TensorFlow.js today and unlock the next generation of web applications powered by machine learning. From training to deployment, the journey to AI-enhanced web experiences begins here. You can use this notebook to experiment further: [Tensorflow Pretrained Text Model](https://app.scribbler.live/?jsnb=./examples/Tensorflow-Pretrained.jsnb).
+
+## Related
+
+- [TensorFlow.js examples](/tensorflow-js-examples.html)
+- [AI in the browser](/ai-in-browser.html)

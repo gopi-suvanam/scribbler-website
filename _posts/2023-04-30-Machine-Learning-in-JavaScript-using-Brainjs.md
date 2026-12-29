@@ -301,3 +301,6 @@ Relying on JavaScript means that Brain.js is confined to environments where Java
 
 Brain.js offers a unique opportunity to integrate machine learning into JavaScript applications, providing several advantages such as ease of use, seamless web integration, and client-side processing. However, it also comes with notable disadvantages, including performance limitations, limited functionality, and scalability challenges.
 
+## Related
+
+- [AI in the browser](/ai-in-browser.html)

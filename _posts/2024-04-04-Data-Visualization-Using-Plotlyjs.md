@@ -365,3 +365,7 @@ Here are some alternatives to Plotly.js for data visualization:
    - [C3.js](https://c3js.org/)
 
 Each of these libraries has its strengths and use cases, so choosing one depends on specific project requirements and developer preferences.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

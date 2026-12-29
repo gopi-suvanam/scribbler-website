@@ -173,3 +173,6 @@ exportChartAsImage(myChart);
 
 With these basics, you can explore advanced features like multiple datasets, stacked charts, real-time updates, and custom plugins.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

@@ -79,3 +79,8 @@ We’re moving from a world where coding is locked inside local IDEs to one wher
 ---
 
 Do you want me to also craft a **shorter LinkedIn-style summary** of this article so you can share it as a teaser and drive traffic to Scribbler?
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)
+- [Online JavaScript compiler](/online-javascript-compiler.html)

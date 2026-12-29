@@ -129,3 +129,7 @@ If you’re still using an IDE for everything — from building apps to testing 
 Scribbler gave me that. It made coding *fun again* — not just productive.
 
 And that’s why I stopped using IDEs for prototyping.
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

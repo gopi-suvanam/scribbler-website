@@ -78,3 +78,7 @@ Text classification can also be used to identify and classify named entities, su
     const entities = ner.get_entities(text);
 
     console.log(`The named entities in "${text}" are ${entities}`);
+
+## Related
+
+- [AI in the browser](/ai-in-browser.html)

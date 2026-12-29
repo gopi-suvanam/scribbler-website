@@ -118,3 +118,7 @@ You don’t need a launch checklist. You need a working proof of concept. And if
 
 
 **Prototype first. Architect later. That’s how we build now.**
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

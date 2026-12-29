@@ -147,6 +147,9 @@ Load data, compute statistics and chart it in the page.
 
 ## Keep going
 
+- [JavaScript notebook](/javascript-notebook.html) &mdash; the product, and what the cells are for.
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html) &mdash; the same material as a shorter path.
+- [AI in the browser](/ai-in-browser.html) &mdash; where the AI lessons lead: models that run in the page.
 - [Video tutorials](/tutorials/) &mdash; short walkthroughs of cells, saving, plotting and embedding.
 - [Example notebooks](/examples/) &mdash; 129 runnable notebooks to read and fork.
 - [Docs](/docs/) &mdash; every feature and how to use it.

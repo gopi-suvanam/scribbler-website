@@ -85,7 +85,6 @@ Don’t just document your APIs. **Notebook them.**
 
 Notebooks exist in many forms, but Scribbler is uniquely positioned for API and library learning. Unlike heavy scientific notebook tools, Scribbler runs directly in JavaScript, in the same ecosystem where most APIs and libraries already live. That means no context-switching, no complex environment setup, and no heavyweight dependencies. Developers can open a Scribbler notebook and immediately interact with the exact tools they’re trying to learn. Its lightweight, web-first design makes sharing effortless: a notebook isn’t just a tutorial, it’s a live, portable playground that lowers the barrier for exploration and accelerates adoption.
 
+## Related
 
-
-
-
+- [JavaScript notebook](/javascript-notebook.html)

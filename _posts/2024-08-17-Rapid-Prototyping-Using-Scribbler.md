@@ -71,6 +71,7 @@ Scribbler provides the ability to export the current notebook as an HTML file. B
 
 ### Downloading Output as HTML
 In scenarios where only the output of the notebook is required, users can download the output as an HTML file. By selecting the "Download only output as HTML" option, the current notebook's output is saved as an HTML file on the local machine. This feature allows users to extract and share the results of their notebook without including the underlying code. The static HTML can be used for demo purposes and documentation.
- 
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

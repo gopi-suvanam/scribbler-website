@@ -416,4 +416,7 @@ _it stops being “AI infrastructure” and becomes:
 * Sample page: [https://decentralized-intelligence.com/scribbler-webnn/sample/](https://decentralized-intelligence.com/scribbler-webnn/sample/)
 * Scribbler Notebook: [https://app.scribbler.live/?jsnb=https://decentralized-intelligence.com/scribbler-webnn/sample/WebNN-Stable-Diffusion.jsnb](https://app.scribbler.live/?jsnb=https://decentralized-intelligence.com/scribbler-webnn/sample/WebNN-Stable-Diffusion.jsnb)
 
+## Related
 
+- [ONNX Runtime Web examples](/onnx-runtime-web.html)
+- [AI in the browser](/ai-in-browser.html)

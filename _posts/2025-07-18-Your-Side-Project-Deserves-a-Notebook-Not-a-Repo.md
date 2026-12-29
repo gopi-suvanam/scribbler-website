@@ -135,3 +135,7 @@ Your side project doesn’t need another empty repo — it needs a **creative wo
 **Start in a notebook. Ship faster. Learn in public.** When it’s real, *then* give it a repo.
 
 > Try Scribbler and start your next experiment in under a minute: [app.scribbler.live](https://app.scribbler.live).
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

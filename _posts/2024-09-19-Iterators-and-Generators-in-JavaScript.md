@@ -219,3 +219,6 @@ gen.next().value.then((data1) => {
 
 In this example, `yield` pauses execution until the promise is resolved, making it possible to handle asynchronous actions in a more linear, readable way. Generators, with their ability to yield values lazily and resume execution, are powerful tools for creating infinite sequences, managing async operations, and building advanced custom iterables.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

@@ -186,3 +186,6 @@ Both Scribbler and Jupyter are interactive notebook tools that allow for live co
 
 These resources should help you get started with Scribbler, learn more about its capabilities, and connect with the community for support and collaboration. If you have any specific questions or need further assistance, feel free to ask!
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

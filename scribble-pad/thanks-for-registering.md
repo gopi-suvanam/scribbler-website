@@ -2,6 +2,8 @@
 title: Thanks for Registering
 description: Code. Hack. Win. Every idea starts with a Scribble.
 layout: page
+noindex: true
+sitemap: false
 ---
 
 ## Thanks for registering for registering

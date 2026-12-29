@@ -39,3 +39,8 @@ A Pomodoro timer helps users manage their work and break intervals effectively. 
 
 ### 10. Drawing App:
 A drawing application allows users to unleash their creativity by sketching and painting on a canvas. By implementing drawing functionalities with JavaScript and HTML5 canvas element, beginners learn about mouse events, rendering graphics, and creating interactive experiences. This project encourages experimentation and artistic expression.
+
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [JavaScript notebook](/javascript-notebook.html)

@@ -167,3 +167,7 @@ By mastering the various Regex patterns and JavaScript's built-in support, you c
 
 
 [*Start experimenting with Regex in your JavaScript code today!*](https://app.scribbler.live/?jsnb=github:gopi-suvanam/scribbler-examples/Regex-Text-Manipulation.jsnb)
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

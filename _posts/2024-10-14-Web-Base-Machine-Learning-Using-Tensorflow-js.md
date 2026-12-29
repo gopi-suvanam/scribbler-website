@@ -174,3 +174,8 @@ This code fetches the data, preprocesses it, builds and trains the model, and fi
 
 
 By leveraging browser-based machine learning, you can create interactive, real-time applications that do not require server-side infrastructure. Try experimenting with different datasets and model architectures to see the full potential of TensorFlow.js!
+
+## Related
+
+- [TensorFlow.js examples](/tensorflow-js-examples.html)
+- [AI in the browser](/ai-in-browser.html)

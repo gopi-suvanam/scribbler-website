@@ -130,3 +130,6 @@ In this case, since `promise2` rejects first, the `.catch()` block is executed.
 
 Use `Promise.all()` when you need all promises to complete, and `Promise.race()` when you need only the first promise to settle, regardless of its outcome. By mastering these methods, you can better manage complex asynchronous workflows in your applications.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

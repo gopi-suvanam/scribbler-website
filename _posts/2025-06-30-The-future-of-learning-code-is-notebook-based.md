@@ -139,4 +139,7 @@ And for platforms like Scribbler, it’s the new default for **learning, experim
 The future of learning code is interactive. It's visual. It's shareable.
 And it’s notebook-based.
 
+## Related
 
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [JavaScript notebook](/javascript-notebook.html)

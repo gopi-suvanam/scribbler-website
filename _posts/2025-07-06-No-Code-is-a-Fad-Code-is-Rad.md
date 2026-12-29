@@ -144,3 +144,6 @@ Code is rad.
 
 And with Scribbler — it's never been more fun.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

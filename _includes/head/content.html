@@ -7,6 +7,8 @@
 
 <link rel="canonical" href="{{ canonicalUrl }}">
 
+{% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
+
 <meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="Scribbler">
 <meta property="og:title" content="{{ pageTitle | strip_html | escape }}">

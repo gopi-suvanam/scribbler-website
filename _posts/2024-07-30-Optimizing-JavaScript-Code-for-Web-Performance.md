@@ -482,3 +482,6 @@ Continuous monitoring and optimization are key to maintaining high performance. 
 - Proactive identification and resolution of performance issues.
 - Enhanced user experience through continuous optimization.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

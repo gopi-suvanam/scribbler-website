@@ -143,3 +143,6 @@ Scribbler is not just another JavaScript tool; it’s a gateway to bringing the 
 
 Whether you’re simulating data, building machine learning models, or visualizing complex datasets, Scribbler provides the tools you need to perform scientific computation without the overhead of traditional software. As the JavaScript ecosystem continues to grow, so too will the possibilities for what you can achieve with Scribbler in scientific research and beyond.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

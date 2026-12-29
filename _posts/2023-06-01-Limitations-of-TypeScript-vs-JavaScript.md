@@ -52,5 +52,6 @@ TypeScript is developed and maintained by Microsoft, which provides strong leade
 #### Long-Term Sustainability:
 TypeScript's association with Microsoft provides a sense of stability and long-term support. With Microsoft's backing, TypeScript is likely to receive continued investment and updates, ensuring its viability for years to come. But, like other Micorsoft technologies (remember .NET, VBA) it can decline when the season changes. JavaScript, being an open standard, benefits from widespread adoption and the collective efforts of the community and industry. Its longevity and sustained popularity make it a safe bet for long-term sustainability. The open nature of JavaScript allows multiple vendors and organizations to contribute to its development, reducing the risk of a single point of failure and ensuring its ongoing evolution and compatibility.
 
+## Related
 
-
+- [JavaScript notebook](/javascript-notebook.html)

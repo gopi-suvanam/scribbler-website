@@ -57,10 +57,11 @@ It suits people who learn by doing and who already have a reason to want JavaScr
 
 ## Related
 
-- [JavaScript playground](/javascript-playground.html) once you want to try things beyond the lessons.
-- [Online JavaScript compiler](/online-javascript-compiler.html) for a quick check of one snippet.
-- [Example notebooks](/examples/) to see what the language is for, once you have the basics.
-- [Docs](/docs/) for how the notebook itself works.
+- [The 10-lesson JavaScript course, the longer path](/learn/)
+- [JavaScript notebook, where the lessons run](/javascript-notebook.html)
+- [Playground for trying a line on its own](/javascript-playground.html)
+- [Example: design patterns in JavaScript](/examples/design-patterns/)
+- [Docs: every feature of the notebook](/docs/)
 
 ## Questions
 

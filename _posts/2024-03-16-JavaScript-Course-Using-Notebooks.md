@@ -35,3 +35,8 @@ See the documentation for more details: [Scribbler Docs](https://scribbler.live/
 
 ## Go for it!
 In conclusion, Scribbler is a powerful and versatile online tool for learning JavaScript online. Its interactive learning environment, rich features, and collaborative capabilities make it an ideal choice for beginners and experienced coders alike. Whether you're looking to master the fundamentals of JavaScript or explore advanced concepts and techniques, Scribbler provides the tools and resources you need to succeed. So why wait? Start your JavaScript journey with Scribbler today and unlock your full coding potential!
+
+## Related
+
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [JavaScript notebook](/javascript-notebook.html)

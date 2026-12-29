@@ -11,8 +11,8 @@ Credits: The notebook linked in this article has been built by [xFaron](https://
 ## Introduction to XR and AI
 
 The convergence of Extended Reality (XR) and Artificial Intelligence (AI) is transforming the digital landscape, enabling immersive, intelligent experiences that blend the virtual and physical worlds. As these technologies evolve, JavaScript emerges as a powerful tool to develop interactive XR applications infused with AI capabilities. This article explores how JavaScript can be used to create XR applications enhanced by AI, showcasing the possibilities and providing practical insights for developers. For specific articles on XR and AI, check out:
-- [Scribbler XR Articles](https://scribbler.live/categories/XR)
-- [Scribbler AI Articles](https://scribbler.live/categories/AI-ML)
+- [Scribbler XR Articles](https://scribbler.live/categories/XR.html)
+- [Scribbler AI Articles](https://scribbler.live/categories/AI-ML.html)
 
 **Understanding XR and AI**
 
@@ -321,5 +321,6 @@ Here are some key JavaScript libraries for combining **Extended Reality (XR)** a
 
 By combining these XR and AI libraries, you can build immersive and intelligent experiences that are interactive and adaptable based on real-time data.
 
+## Related
 
-
+- [AI in the browser](/ai-in-browser.html)

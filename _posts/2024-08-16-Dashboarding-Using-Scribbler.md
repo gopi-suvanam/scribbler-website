@@ -123,3 +123,6 @@ Export to github repo using: _File->Github_. You will need to input the username
 
 This example demonstrates how easy it is to combine data visualization, interactivity, and external data loading into a cohesive dashboard using Scribbler. With seamless Plotly integration, the ability to load external libraries, and the ease of embedding notebooks into other applications, Scribbler stands out as an excellent choice for anyone looking to build cutting-edge dashboards.
 
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

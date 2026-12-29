@@ -140,4 +140,6 @@ By incorporating these external libraries into your Scribbler projects, you can 
 
 Remember to refer to the official documentation of each library for the latest CDN links, usage instructions, and API details. By effectively utilizing these resources, you can unlock the full potential of Scribbler and create even more impressive and interactive projects.
 
+## Related
 
+- [JavaScript notebook](/javascript-notebook.html)

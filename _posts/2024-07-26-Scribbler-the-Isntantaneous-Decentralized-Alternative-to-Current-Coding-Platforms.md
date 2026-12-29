@@ -339,7 +339,6 @@ Scribbler's unique features drive innovation by enabling new ways of coding and 
 
 3. **Decentralized AI**: Scribbler can be used to develop and deploy AI models that run directly in the browser, enabling decentralized AI applications. This approach reduces reliance on centralized servers and can improve privacy, performance, and scalability.
 
+## Related
 
-
-
-
+- [JavaScript notebook](/javascript-notebook.html)

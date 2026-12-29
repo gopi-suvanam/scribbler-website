@@ -267,3 +267,7 @@ This article explores the ideal scenarios for using Bubble Sort, Quick Sort, and
 
 **Not Ideal For:**
 - Environments with severe memory constraints, as Merge Sort requires additional memory space proportional to the size of the array (O(n) space complexity).
+
+## Related
+
+- [JavaScript notebook](/javascript-notebook.html)

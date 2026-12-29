@@ -220,3 +220,8 @@ it's a preview of a future where:
 > Scribbler is the notebook for it.**
 
 -
+
+## Related
+
+- [AI in the browser](/ai-in-browser.html)
+- [WebGPU examples](/webgpu-examples.html)
