@@ -44,10 +44,11 @@ It does not fit when you need a large model, a long training run, or reproducibi
 
 ## Related
 
-- [AI in the browser](/ai-in-browser.html), the wider map.
-- [ONNX Runtime Web examples](/onnx-runtime-web.html) if you trained elsewhere and want to run the result here.
-- [WebGPU examples](/webgpu-examples.html) for the GPU underneath.
-- [Pretrained TensorFlow.js models](/examples/tensorflow-pretrained/) for inference without training.
+- [AI in the browser: the wider map](/ai-in-browser.html)
+- [ONNX Runtime Web, for deploying a model you trained elsewhere](/onnx-runtime-web.html)
+- [Run a language model in the browser](/run-llm-in-browser.html)
+- [Example: a TensorFlow.js model in a notebook](/examples/tensorflow-ml-example/)
+- [Example: a pretrained model loaded in the page](/examples/tensorflow-pretrained/)
 
 ## Questions
 

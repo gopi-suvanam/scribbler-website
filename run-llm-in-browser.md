@@ -72,10 +72,11 @@ If you need a hosted model instead, the [OpenAI](/2025/08/08/Using-OpenAI-APIs-i
 
 ## Related
 
-- [AI in the browser](/ai-in-browser.html), the map of what runs locally.
-- [WebGPU examples](/webgpu-examples.html) for the GPU work underneath this.
-- [ONNX Runtime Web examples](/onnx-runtime-web.html) if your model is already exported.
-- [TensorFlow.js examples](/tensorflow-js-examples.html) for training rather than inference.
+- [AI in the browser: the map of what runs locally](/ai-in-browser.html)
+- [WebGPU examples, the GPU work underneath this](/webgpu-examples.html)
+- [ONNX Runtime Web, if your model is already exported](/onnx-runtime-web.html)
+- [Example: the published WebLLM notebook, with the 3B model](/examples/webllm-experiments/)
+- [Docs: how a notebook runs code in the page](/docs/)
 
 ## Questions
 

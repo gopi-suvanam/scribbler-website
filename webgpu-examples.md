@@ -55,10 +55,11 @@ Check for support before you rely on it. `navigator.gpu` is present in Chrome an
 
 ## Related
 
-- [AI in the browser](/ai-in-browser.html), the wider map.
-- [Run an LLM in the browser](/run-llm-in-browser.html) for the language model case.
-- [ONNX Runtime Web examples](/onnx-runtime-web.html) for models that use WebGPU as one of several backends.
-- [TensorFlow.js examples](/tensorflow-js-examples.html) for training.
+- [AI in the browser: the wider map](/ai-in-browser.html)
+- [Run a language model in the browser](/run-llm-in-browser.html)
+- [ONNX Runtime Web, which uses WebGPU as one backend](/onnx-runtime-web.html)
+- [TensorFlow.js examples, training in the page](/tensorflow-js-examples.html)
+- [Example: a WebLLM notebook that uses these kernels](/examples/webllm-experiments/)
 
 ## Questions
 

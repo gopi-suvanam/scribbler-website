@@ -51,10 +51,11 @@ Use it too for things that are awkward to run locally: a WebGL shader, a Web Aud
 
 ## Related
 
-- [Run JavaScript online](/online-javascript-compiler.html) for a single snippet rather than an experiment.
-- [Online JavaScript notebook](/javascript-notebook.html) when the experiment should be saved and shared.
-- [AI in the browser](/ai-in-browser.html) for the model side of the playground.
-- [Examples](/examples/) for 129 notebooks you can fork instead of starting blank.
+- [JavaScript notebook, when the snippet grows into a file](/javascript-notebook.html)
+- [Online compiler, run and share a snippet](/online-javascript-compiler.html)
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [Example: a chart from a few lines of JavaScript](/examples/plotly-example/)
+- [Docs: the cell menu](/docs/#cell-menu)
 
 ## Questions
 

@@ -165,3 +165,12 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Top 10 JS Interview Problems](/examples/top-10-interview-problems/) &mdash; Run it in the browser and edit it as you read: check palindrome, fizzbuzz, find the factorial of a number.
 
 <p class="mt-4"><a href="https://app.scribbler.live/">Open a blank notebook in the app</a> or read the <a href="/docs/">docs</a> and the <a href="/learn/">10-lesson JavaScript course</a>.</p>
+
+## Start with a guided page
+
+- [JavaScript notebook, what the cells are for](/javascript-notebook.html)
+- [Online compiler, run and share a notebook](/online-javascript-compiler.html)
+- [Playground for a quick snippet](/javascript-playground.html)
+- [AI in the browser, the models that run locally](/ai-in-browser.html)
+- [The 10-lesson JavaScript course](/learn/)
+- [Docs, every feature and how to use it](/docs/)

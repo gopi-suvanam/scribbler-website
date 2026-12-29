@@ -58,10 +58,11 @@ It is the wrong choice when you want to train in the page (that is TensorFlow.js
 
 ## Related
 
-- [AI in the browser](/ai-in-browser.html), the wider map.
-- [TensorFlow.js examples](/tensorflow-js-examples.html) if you are training rather than deploying.
-- [WebGPU examples](/webgpu-examples.html) for the backend underneath.
-- [Run an LLM in the browser](/run-llm-in-browser.html) for the language model case.
+- [AI in the browser: the wider map](/ai-in-browser.html)
+- [Run a language model in the browser, without ONNX](/run-llm-in-browser.html)
+- [TensorFlow.js, if you are training rather than deploying](/tensorflow-js-examples.html)
+- [Example: a trained model running in a notebook](/examples/tensorflow-ml-example/)
+- [Docs: how a notebook runs code in the page](/docs/)
 
 ## Questions
 

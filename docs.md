@@ -289,7 +289,16 @@ Interactive notebooks also support the dynamic import feature of ES6 modules. Us
 ### Preloaded Libraries and DI-Labs
 D3 and Plotlyjs libraries are preloaded in Scribbler, offering powerful data visualization capabilities. Additionally, the DI-Labs sister project provides an easy-to-use interface for working with data, including plotting, array manipulation, and scientific computing. Users can explore the provided example at https://decentralized-intelligence.com/jsnb/#/jsnb/examples/AMM-Simulation.jsnb to gain insights into the potential of DI-Labs and its integration within interactive notebooks.
 
+## Where to go next
 
-
-	
-	
+- [JavaScript notebook, the product this page documents](/javascript-notebook.html)
+- [Online JavaScript compiler](/online-javascript-compiler.html)
+- [JavaScript playground](/javascript-playground.html)
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [AI in the browser, models that run in the page](/ai-in-browser.html)
+- [Run a language model in the browser](/run-llm-in-browser.html)
+- [WebGPU examples](/webgpu-examples.html)
+- [ONNX Runtime Web examples](/onnx-runtime-web.html)
+- [TensorFlow.js examples](/tensorflow-js-examples.html)
+- [The 10-lesson JavaScript course](/learn/)
+- [Example notebooks](/examples/)

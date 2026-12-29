@@ -50,10 +50,11 @@ The line is roughly: a snippet you can paste in under a minute belongs here. Any
 
 ## Related
 
-- [Online JavaScript notebook](/javascript-notebook.html) when you want cells, saving and sharing rather than one throwaway snippet.
-- [JavaScript playground](/javascript-playground.html) when you want to try a library rather than a line.
-- [Learn JavaScript interactively](/interactive-javascript-tutorial.html) if you are starting from the beginning.
-- [Docs](/docs/) for the keyboard shortcuts and the file menu.
+- [JavaScript notebook: cells, state and output that stay in the page](/javascript-notebook.html)
+- [Playground, for one snippet with no file to keep](/javascript-playground.html)
+- [Interactive JavaScript tutorial](/interactive-javascript-tutorial.html)
+- [Example: design patterns written as JavaScript cells](/examples/design-patterns/)
+- [Docs: variable scope and top-level await](/docs/#variable-scope)
 
 ## Questions
 

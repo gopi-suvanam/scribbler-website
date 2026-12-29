@@ -88,3 +88,11 @@ When a plain script is the better tool, it usually shows up fast: if nobody need
   ]
 }
 </script>
+
+## Related
+
+- [Online JavaScript compiler: the same page, run and share without the notebook cells](/online-javascript-compiler.html)
+- [JavaScript playground for a quick snippet](/javascript-playground.html)
+- [Interactive JavaScript tutorial, lesson by lesson in the browser](/interactive-javascript-tutorial.html)
+- [Example: plotting with Plotly inside a notebook](/examples/plotly-example/)
+- [Docs: what a cell is and how it runs](/docs/#cells)

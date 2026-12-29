@@ -56,12 +56,11 @@ It does not fit when you need the largest model, when your users are mostly on l
 
 ## Related
 
-- [Run an LLM in the browser](/run-llm-in-browser.html)
-- [WebGPU examples](/webgpu-examples.html)
-- [TensorFlow.js examples](/tensorflow-js-examples.html)
-- [ONNX Runtime Web examples](/onnx-runtime-web.html)
-- [JavaScript playground](/javascript-playground.html) to try a runtime before committing
-- [Docs](/docs/) for how notebooks work
+- [Run a language model in the browser with WebLLM](/run-llm-in-browser.html)
+- [WebGPU examples: compute on the GPU with no model at all](/webgpu-examples.html)
+- [ONNX Runtime Web, for a model you already exported](/onnx-runtime-web.html)
+- [TensorFlow.js examples, for training rather than inference](/tensorflow-js-examples.html)
+- [Example: a WebLLM notebook you can open and run](/examples/webllm-experiments/)
 
 ## Questions
 
