@@ -23,4 +23,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-Charting in Plotly: JavaScript Notebook This is a sample notebook to illustrate the use of plotly graphs using JavaScript.
+

@@ -1,6 +1,6 @@
 ---
-title: "Image Processing Libraries"
-description: "JavaScript Libraries for Image Processing JavaScript ecosystem has a slew of powerful libraries for image processing in the browser."
+title: "JavaScript Libraries for Image Processing"
+description: "The JavaScript libraries worth knowing for image work in the browser, and what each one is good at."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"

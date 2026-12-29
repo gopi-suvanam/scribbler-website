@@ -22,6 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Arrow functions can also be defined without any arguments. The empty parentheses `()` indicate this. **Example 5: Arrow function and `this` keyword**
-
 In the above example `this` inside the traditional function will not refer to `obj`. However, inside an arrow function `this` will retain its lexical `this` binding. These examples illustrate the flexibility and conciseness of arrow functions. They are a valuable addition to the JavaScript language, simplifying code and making it more readable, especially when dealing with shorter, more functional-style programming constructs. Remember that arrow functions do not have their own `this` binding and inherit the `this` value from their surrounding lexical scope.

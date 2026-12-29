@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: concatenating arrays, extending the objects, dynamic function arguments.
+

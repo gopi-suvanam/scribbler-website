@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: using set, using spread and set together, heterogeneous type arrays.
+

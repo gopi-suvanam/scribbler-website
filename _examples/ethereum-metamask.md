@@ -1,6 +1,6 @@
 ---
 title: "Ethereum and MetaMask"
-description: "Accessing Ethereum Blockchain using Metamask This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///."
+description: "Accessing Ethereum Blockchain using Metamask. This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
@@ -11,8 +11,8 @@ source_site: "examples.scribbler.live"
 source_path: "Libraries-APIs/Ethereum-Metamask.jsnb"
 last_modified_at: 2026-03-25
 related:
-- image-libraries
 - ipfs-in-browser
+- image-libraries
 - parallel-js-examples
 headings: []
 crumbs:
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#libraries-and-apis
 ---
 
-Accessing Ethereum Blockchain using Metamask This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///. You will require Metamask add-on added to the browser. Run the next cell to connect to Metamask and then run the cell after that.
+You will require Metamask add-on added to the browser. Run the next cell to connect to Metamask and then run the cell after that.

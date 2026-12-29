@@ -22,6 +22,6 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Dynamic System Simulation Run the next cell to define the simulation and the subsequent cells to run it. This simulation uses native JavaScript function setInterval. This example demonstrates a simulation of a bouncing ball. The ball bounces off the edges of a rectangle but the right edge of the rectangle is also moving to and fro. This creates a chaotic behaviour (I think).
+Dynamic System Simulation Run the next cell to define the simulation and the subsequent cells to run it. This example demonstrates a simulation of a bouncing ball. The ball bounces off the edges of a rectangle but the right edge of the rectangle is also moving to and fro. This creates a chaotic behaviour (I think).
 
 Scatter plot and heatmaps Next we plot the evolution of the ball as a graph than as an animation. We take 1000 steps of simulation.

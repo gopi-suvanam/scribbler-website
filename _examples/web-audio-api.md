@@ -1,6 +1,6 @@
 ---
 title: "Web Audio API"
-description: "For Interactive Sound Applications in JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in..."
+description: "For Interactive Sound Applications in. JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in..."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
@@ -12,8 +12,8 @@ source_path: "Libraries-APIs/Web-Audio-API.jsnb"
 last_modified_at: 2026-03-25
 related:
 - ethereum-metamask
-- image-libraries
 - ipfs-in-browser
+- image-libraries
 headings:
 - "Getting Started with Web Audio API"
 - "Real-time Audio Synthesis"

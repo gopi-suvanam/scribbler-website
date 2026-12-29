@@ -28,4 +28,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: check palindrome, fizzbuzz, find the factorial of a number.
+

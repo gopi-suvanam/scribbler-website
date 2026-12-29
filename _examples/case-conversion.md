@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: convert to uppercase, capitalize the first letter, title case (capitalize each word).
+

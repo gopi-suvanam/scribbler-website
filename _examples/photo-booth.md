@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Photo Booth: Random Photo Filters: open it in Scribbler and run it in your browser, no setup or server.
+

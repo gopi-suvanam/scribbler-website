@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-Reinforcement Learning Using Tensofrlow.js A simple reinforcement learning algorithm using Q-Learning in JavaScript with TensorFlow.js.
+

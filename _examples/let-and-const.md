@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-**Explanation:** The `let` keyword ensures that the loop counter `i` is only accessible within the `for` loop's scope. Outside the loop, `i` is not defined. This is in contrast to using `var`, which would have created a function-scoped variable.
+This is in contrast to using `var`, which would have created a function-scoped variable.

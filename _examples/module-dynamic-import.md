@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Dynamic Module Import: open it in Scribbler and run it in your browser, no setup or server.
+

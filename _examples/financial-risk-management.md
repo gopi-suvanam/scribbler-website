@@ -1,6 +1,6 @@
 ---
 title: "Financial Risk Calculations"
-description: "Financial Risk Management Calculations in JavaScript Implementing financial risk management tools in JavaScript"
+description: "Financial Risk Management Calculations in. JavaScript Implementing financial risk management tools in JavaScript"
 layout: example
 category: "Finance"
 category_slug: "finance"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#finance
 ---
 
-Financial Risk Management Calculations in JavaScript Implementing financial risk management tools in JavaScript
+

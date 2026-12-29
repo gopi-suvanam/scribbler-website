@@ -26,4 +26,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: power of string concatination, conversion to integer, explicit string conversion.
+

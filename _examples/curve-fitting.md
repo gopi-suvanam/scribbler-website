@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Curve Fitting and Interpolation Techniques Curve fitting and interpolation techniques are powerful tools for analyzing and modeling data in JavaScript.
+

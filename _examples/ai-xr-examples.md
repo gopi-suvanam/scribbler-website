@@ -1,6 +1,6 @@
 ---
 title: "AI in XR: EmotiCam"
-description: "About the UI The UI is made up of two sections. The first section displays the camera feed."
+description: "About the UI. The UI is made up of two sections. The first section displays the camera feed."
 layout: example
 category: "AI and data science"
 category_slug: "ai-and-data-science"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-About the UI The UI is made up of two sections. The first section displays the camera feed. The second section displays the current emotion detected by the AI. There are two buttons in the first section. One is to turn on and off the camera. Other button is to change the filters. You can click this button and it will cycle through all the availible filters
+The second section displays the current emotion detected by the AI. There are two buttons in the first section. One is to turn on and off the camera. Other button is to change the filters. You can click this button and it will cycle through all the availible filters

@@ -1,6 +1,6 @@
 ---
 title: "Testing REST APIs from a Notebook"
-description: "API Testing JavaScript Notebook JavaScript can be used in Scribbler easily to test REST APIs easily."
+description: "API Testing. JavaScript Notebook JavaScript can be used in Scribbler easily to test REST APIs easily."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
@@ -24,7 +24,5 @@ crumbs:
 - name: "Advanced JavaScript"
   url: /examples/#advanced-javascript
 ---
-
-API Testing JavaScript Notebook JavaScript can be used in Scribbler easily to test REST APIs easily.
 
 JavaScript can be used in Scribbler easily to test REST APIs easily. JS can handle various methods (GET, POST etc) and authenitcation mechanisms. See this article for more details: Testing APIs using JavaScript .

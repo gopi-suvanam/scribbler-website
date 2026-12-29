@@ -27,4 +27,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: startswith() / endswith(), charat() / charcodeat(), concat().
+

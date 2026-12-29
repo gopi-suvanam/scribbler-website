@@ -25,6 +25,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Monte Carlo Simulation for Estimating the Value of π Let's demonstrate a simple Monte Carlo simulation in JavaScript to estimate the value of π using random sampling in a unit square and circle:
-
 Monte Carlo Integration for Area Estimation Suppose we want to estimate the area under the curve of a given function f(x) within a specified interval [a, b] using Monte Carlo integration:

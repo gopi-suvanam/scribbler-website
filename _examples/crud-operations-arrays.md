@@ -25,4 +25,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: remove an element, replace an element, add an element to the end.
+

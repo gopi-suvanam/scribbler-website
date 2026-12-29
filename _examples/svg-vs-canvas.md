@@ -19,4 +19,4 @@ crumbs:
   url: /examples/#xr-and-image-processing
 ---
 
-SVG vs Canvas: run it in the browser, camera permission is the only setup.
+

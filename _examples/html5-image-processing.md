@@ -1,6 +1,6 @@
 ---
-title: "Image Processing with HTML5 Canvas"
-description: "HTML5 Image Processing Using Canvas HTML5 provides the `<canvas>` element, a powerful drawing surface that allows for dynamic rendering of graphics and images. Combined..."
+title: "HTML5 Image Processing Using Canvas"
+description: "Edit images in the browser with the HTML5 canvas: draw, filter, transform and export, with the code in the page."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"

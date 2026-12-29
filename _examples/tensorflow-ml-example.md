@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#ai-and-data-science
 ---
 
-Machine Learning with TensorFlow.js: run this AI notebook in your browser, no server and no GPU cluster.
+

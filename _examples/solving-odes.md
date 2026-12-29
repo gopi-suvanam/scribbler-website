@@ -1,6 +1,6 @@
 ---
 title: "Differential Equations Solving with JavaScript"
-description: "Solving differential equations with JavaScript opens up a world of possibilities for developers to tackle complex problems in science, engineering, and other fields."
+description: "Solving differential equations with. JavaScript opens up a world of possibilities for developers to tackle complex problems in science, engineering, and other fields."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"

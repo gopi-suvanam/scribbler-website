@@ -28,6 +28,4 @@ crumbs:
   url: /examples/#scientific-computing
 ---
 
-Linear Equation Solver Solving the system of equations: 2x + 3y = 8 x - y = -1 Solve
-
 Engineering Deisgn: Truss As an exercise implement the truss code here Check for details: Truss Structure Design Tool

@@ -166,6 +166,14 @@ def title_for(a, ov):
     return base[:90]
 
 
+def fix_runon(s):
+    """Add the missing period when a heading runs into the sentence after it."""
+    m = re.match(r"^([A-Z][^.:!?]{4,60}?)\s+(?=(?:This|The|It|We|You|A|An|Here|That|These|HTML5|JavaScript)\s)", s)
+    if m and 2 <= len(m.group(1).split()) <= 8:
+        return m.group(1) + ". " + s[m.end():]
+    return s
+
+
 def trim(s, n=175):
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) <= n:
@@ -181,7 +189,7 @@ def description_for(a, title, ov):
         if s.lower().startswith(title.lower()):
             s = s[len(title):].lstrip(" :.-")
         if len(s.split()) >= 10:
-            return trim(s[:1].upper() + s[1:])
+            return trim(fix_runon(s[:1].upper() + s[1:]))
     extra = []
     for h in a["headings"][1:6]:
         h = re.sub(r"^\s*\d+[.)]\s*", "", h).strip()
@@ -319,7 +327,19 @@ def main():
             fm.append("headings: []")
         fm += ["crumbs:", "- name: Examples", "  url: /examples/",
                f"- name: {fm_value(a['category_label'])}", f"  url: /examples/#{cat_slug}", "---"]
-        body = "\n\n".join(a["prose"][:2]).strip() or a["description"]
+        # The page's description is drawn from the notebook's own prose, so the body
+        # must not repeat it: keep only the sentences the description did not use.
+        body = ""
+        prose = a["prose"]
+        if prose:
+            norm = lambda t: re.sub(r"[^a-z0-9 ]", "", t.lower())
+            desc_norm = norm(a["description"])
+            keep = [x for x in re.split(r"(?<=[.!?])\s+", prose[0])
+                    if norm(x)[:40] not in desc_norm]
+            parts = [" ".join(keep).strip()] + prose[1:2]
+            body = "\n\n".join(x for x in parts if len(x) > 60).strip()
+            if len(body) < 120 and len(prose) > 1:
+                body = prose[1].strip()
         open(os.path.join(coll, a["slug"] + ".md"), "w", encoding="utf-8").write(
             "\n".join(fm) + "\n\n" + body + "\n")
 

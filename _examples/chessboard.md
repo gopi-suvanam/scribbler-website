@@ -1,6 +1,6 @@
 ---
 title: "Build a Chessboard in HTML and JavaScript"
-description: "JavaScript Code for Chess Board Game This notebook shows how you can use html, css and vanilla JavaScript for building a board game. Use the notebook to make your own..."
+description: "JavaScript Code for Chess Board Game. This notebook shows how you can use html, css and vanilla JavaScript for building a board game. Use the notebook to make your own..."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
@@ -22,6 +22,6 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-JavaScript Code for Chess Board Game This notebook shows how you can use html, css and vanilla JavaScript for building a board game. Use the notebook to make your own gaming app. You can also purchase the complete working code (with AI) and run it on your own
+Use the notebook to make your own gaming app. You can also purchase the complete working code (with AI) and run it on your own
 
 Now that you have checked out how to easily implement Chessboard in HTML and JS, check out our paid premium notebook for AI chess and more advanced UI using chessboard.js: Buy Premium Notebook: Chess with AI

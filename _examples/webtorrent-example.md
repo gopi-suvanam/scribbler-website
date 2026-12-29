@@ -1,6 +1,6 @@
 ---
 title: "WebTorrent in the Browser"
-description: "WebTorrent Example This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e."
+description: "WebTorrent Example. This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"
@@ -12,8 +12,8 @@ source_path: "Libraries-APIs/WebTorrent-Example.jsnb"
 last_modified_at: 2026-03-25
 related:
 - ethereum-metamask
-- image-libraries
 - ipfs-in-browser
+- image-libraries
 headings: []
 crumbs:
 - name: Examples
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#libraries-and-apis
 ---
 
-WebTorrent Example This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e. loads as file:///). Play the next two cells to see the video.
+loads as file:///). Play the next two cells to see the video.

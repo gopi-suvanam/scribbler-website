@@ -1,6 +1,6 @@
 ---
 title: "ES6 Features in JavaScript"
-description: "Sample Notebooks You can do a lot more using Scribbler. Some sample notebooks are below: Dynamic Simulation Option Pricing Solving Differential Equation Machine Learning..."
+description: "Sample Notebooks. You can do a lot more using Scribbler. Some sample notebooks are below: Dynamic Simulation Option Pricing Solving Differential Equation Machine Learning..."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"
@@ -28,4 +28,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-Sample Notebooks You can do a lot more using Scribbler. Some sample notebooks are below: Dynamic Simulation Option Pricing Solving Differential Equation Machine Learning Charts Using Plotly
+

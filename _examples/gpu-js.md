@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#advanced-javascript
 ---
 
-GPU Programming with GPU.js: open it in Scribbler and run it in your browser, no setup or server.
+

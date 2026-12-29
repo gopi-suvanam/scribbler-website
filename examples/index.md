@@ -13,7 +13,7 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 
 <h2 id="ai-and-data-science">AI and data science <span class="text-muted">(12)</span></h2>
 
-- [AI in XR: EmotiCam](/examples/ai-xr-examples/) &mdash; About the UI The UI is made up of two sections. The first section displays the camera feed.
+- [AI in XR: EmotiCam](/examples/ai-xr-examples/) &mdash; About the UI. The UI is made up of two sections. The first section displays the camera feed.
 - [Charting with Plotly in JavaScript](/examples/plotly-example/) &mdash; Charting in Plotly: JavaScript Notebook This is a sample notebook to illustrate the use of plotly graphs using JavaScript.
 - [Data Science in the Browser](/examples/data-science/) &mdash; Data Science in the Browser: run this AI notebook in your browser, no server and no GPU cluster.
 - [Decision Trees in JavaScript](/examples/decision-trees/) &mdash; Decision Trees in JavaScript: run this AI notebook in your browser, no server and no GPU cluster.
@@ -33,7 +33,7 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Computational Physics Visualization](/examples/phsyics-visualization/) &mdash; JavaScript, with its accessibility and powerful visualization capabilities, is a valuable tool for computational physics, especially in educational contexts and...
 - [Cubic Spline Interpolation Using Numeric.js](/examples/cubic-spline-interpolation/) &mdash; Interpolation is a technique used to estimate values between known data points. There are several methods of interpolation, each with its own advantages and characteristics.
 - [Curve Fitting and Interpolation Techniques](/examples/curve-fitting/) &mdash; Curve fitting and interpolation techniques are powerful tools for analyzing and modeling data in JavaScript.
-- [Differential Equations Solving with JavaScript](/examples/solving-odes/) &mdash; Solving differential equations with JavaScript opens up a world of possibilities for developers to tackle complex problems in science, engineering, and other fields.
+- [Differential Equations Solving with JavaScript](/examples/solving-odes/) &mdash; Solving differential equations with. JavaScript opens up a world of possibilities for developers to tackle complex problems in science, engineering, and other fields.
 - [Dynamic System Simulation](/examples/dynamic-simulation/) &mdash; Run the next cell to define the simulation and the subsequent cells to run it. This simulation uses native JavaScript function setInterval.
 - [Eigen Decomposition Using Numeric.js](/examples/eigen-decomposition/) &mdash; Eigen decomposition, also known as eigendecomposition or spectral decomposition, is a fundamental concept in linear algebra that decomposes a square matrix into a set of...
 - [Enumerating Primes](/examples/enumerating-primes/) &mdash; Enumerating Prime Numbers Enumerating prime numbers, which means listing or finding all prime numbers within a certain range or up to a specific limit, is useful for...
@@ -51,31 +51,31 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Particle Flow Simulation with Obstacle Interaction](/examples/laminar-flow/) &mdash; The application simulates particle movement in a 2D space, with randomly generated particles entering from the left side of the canvas and bouncing off the top and bottom...
 - [Regula Falsi Method for Solving Equations](/examples/regula-falsi/) &mdash; The Regula Falsi method, also known as the false position method, is a numerical method used to find the root of an equation within a given interval. It is an iterative...
 - [Runge-Kutta Method for Differential Equations](/examples/runge-kutta-for-differential-equations/) &mdash; The Runge-Kutta method is a numerical method used to solve ordinary differential equations (ODEs). It is named after the mathematicians Carl Runge and Martin Kutta.
-- [Sample Implementation of Genetic Algorithm](/examples/genetic-algorithm/) &mdash; Explanation of the Genetic Algorithm Implementation GeneticAlgorithm Class - The `GeneticAlgorithm` class represents the genetic algorithm with parameters such as...
+- [Sample Implementation of Genetic Algorithm](/examples/genetic-algorithm/) &mdash; A genetic algorithm implemented from scratch in JavaScript: selection, crossover and mutation, with a population you can watch evolve.
 - [Scientific Computation](/examples/scientific-computation/) &mdash; Linear Equation Solver Solving the system of equations: 2x + 3y = 8 x - y = -1 Solve
 - [Simple JavaScript Simulation](/examples/simple-simulation/) &mdash; Run the next cell to define the simulation and the click on the "Start Simulation" button. This simulation uses native JavaScript function setInterval.
 - [Singular Value Decomposition Using Numeric.js](/examples/singular-value-decomposition/) &mdash; SVD stands for Singular Value Decomposition. It is a powerful matrix factorization technique used in linear algebra and numerical analysis.
 - [Spectral Analysis](/examples/spectral-analysis/) &mdash; Spectral Analysis: run it in the browser and change the parameters as you read.
 - [Statistical Analysis in JavaScript](/examples/statistical-analysis/) &mdash; JavaScript provides a versatile and powerful platform for performing statistical analysis
-- [Sugarscape Agent-Based Model](/examples/sugarscape/) &mdash; Sugarscape Modeling The Sugarscape model is a powerful tool for understanding complex social dynamics through simple rules.
+- [Sugarscape Agent-Based Model](/examples/sugarscape/) &mdash; Sugarscape Modeling. The Sugarscape model is a powerful tool for understanding complex social dynamics through simple rules.
 
 <h2 id="finance">Finance <span class="text-muted">(5)</span></h2>
 
 - [Automated Market Making Simulation](/examples/amm-simulation/) &mdash; This notebook explores Monte-Carlo simulation of an Automated Market Maker . This uses libraries from my other project DI-Libs .
-- [Black-Scholes Option Pricing](/examples/black-scholes/) &mdash; Black-Scholes Example This notebook implements Black-Scholes formula in JavaScript including calculation of Greeks. The Black-Scholes model, also known as the...
+- [Black-Scholes Option Pricing](/examples/black-scholes/) &mdash; Black-Scholes Example. This notebook implements Black-Scholes formula in JavaScript including calculation of Greeks. The Black-Scholes model, also known as the...
 - [Black-Scholes Simulation](/examples/black-scholes-simulation/) &mdash; This notebook simulates option prices for 10mln different scenarios (coming out of random-normal distrinution) and takes average of the prices. The distribution of prices...
 - [Financial Functions in JavaScript](/examples/financial-computations/) &mdash; Financial Computation JavaScript, with its flexibility and ease of use, is well-suited for performing financial calculations.
-- [Financial Risk Calculations](/examples/financial-risk-management/) &mdash; Financial Risk Management Calculations in JavaScript Implementing financial risk management tools in JavaScript
+- [Financial Risk Calculations](/examples/financial-risk-management/) &mdash; Financial Risk Management Calculations in. JavaScript Implementing financial risk management tools in JavaScript
 
 <h2 id="libraries-and-apis">Libraries and APIs <span class="text-muted">(7)</span></h2>
 
-- [Ethereum and MetaMask](/examples/ethereum-metamask/) &mdash; Accessing Ethereum Blockchain using Metamask This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///.
-- [Image Processing Libraries](/examples/image-libraries/) &mdash; JavaScript Libraries for Image Processing JavaScript ecosystem has a slew of powerful libraries for image processing in the browser.
+- [Ethereum and MetaMask](/examples/ethereum-metamask/) &mdash; Accessing Ethereum Blockchain using Metamask. This notebook shows some examples of using Metamask API to connect with blockchain. It runs only with http and not on file:///.
 - [IPFS in the Browser](/examples/ipfs-in-browser/) &mdash; IPFS in Browser IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It provides...
+- [JavaScript Libraries for Image Processing](/examples/image-libraries/) &mdash; The JavaScript libraries worth knowing for image work in the browser, and what each one is good at.
 - [Parallel Computing with Parallel.js](/examples/parallel-js-examples/) &mdash; Parallel Computing with Parallel.js: run it in the browser and swap in your own inputs.
 - [Particle Effects with particles.js](/examples/particle-js/) &mdash; Particle Effects with particles.js: run it in the browser and swap in your own inputs.
-- [Web Audio API](/examples/web-audio-api/) &mdash; For Interactive Sound Applications in JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in...
-- [WebTorrent in the Browser](/examples/webtorrent-example/) &mdash; WebTorrent Example This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e.
+- [Web Audio API](/examples/web-audio-api/) &mdash; For Interactive Sound Applications in. JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in...
+- [WebTorrent in the Browser](/examples/webtorrent-example/) &mdash; WebTorrent Example. This notebook loads a P2P file using WebTorrent library (which used WebRTC in the background). WebRTC may not work if JSNB be is not hosted (i.e.
 
 <h2 id="xr-and-image-processing">XR and image processing <span class="text-muted">(1)</span></h2>
 
@@ -83,21 +83,21 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 
 <h2 id="advanced-javascript">Advanced JavaScript <span class="text-muted">(19)</span></h2>
 
-- [Build a Chessboard in HTML and JavaScript](/examples/chessboard/) &mdash; JavaScript Code for Chess Board Game This notebook shows how you can use html, css and vanilla JavaScript for building a board game. Use the notebook to make your own...
+- [Build a Chessboard in HTML and JavaScript](/examples/chessboard/) &mdash; JavaScript Code for Chess Board Game. This notebook shows how you can use html, css and vanilla JavaScript for building a board game. Use the notebook to make your own...
 - [Closure Examples in JavaScript](/examples/closure-examples/) &mdash; Run it in the browser and edit it as you read: usage in private variables, usage in iterators.
 - [Closures in JavaScript](/examples/closure-in-javascript/) &mdash; Closures in JavaScript: open it in Scribbler and run it in your browser, no setup or server.
 - [const vs Object.freeze()](/examples/const-vs-objectfreeze/) &mdash; Run it in the browser and edit it as you read: object.freeze(), deep freeze.
-- [Design Patterns in JavaScript](/examples/design-patterns/) &mdash; Introduction to Design Patterns Design patterns in JavaScript provide reusable solutions to common problems encountered during software development, promoting code...
-- [ES6 Features in JavaScript](/examples/es6-examples/) &mdash; Sample Notebooks You can do a lot more using Scribbler. Some sample notebooks are below: Dynamic Simulation Option Pricing Solving Differential Equation Machine Learning...
+- [Design Patterns in JavaScript](/examples/design-patterns/) &mdash; Reusable solutions to common JavaScript problems, worked through as runnable examples: module, singleton, observer, factory and the rest.
+- [ES6 Features in JavaScript](/examples/es6-examples/) &mdash; Sample Notebooks. You can do a lot more using Scribbler. Some sample notebooks are below: Dynamic Simulation Option Pricing Solving Differential Equation Machine Learning...
 - [Generators vs Iterators](/examples/generators-vs-iterators/) &mdash; Run it in the browser and edit it as you read: generators, infinite sequence generator, custom iterators.
 - [Google Analytics Dashboard](/examples/google-analytics-dashboards/) &mdash; Google Analytics Dashboard: open it in Scribbler and run it in your browser, no setup or server.
 - [GPU Programming with GPU.js](/examples/gpu-js/) &mdash; GPU Programming with GPU.js: open it in Scribbler and run it in your browser, no setup or server.
-- [Image Processing with HTML5 Canvas](/examples/html5-image-processing/) &mdash; HTML5 Image Processing Using Canvas HTML5 provides the `<canvas>` element, a powerful drawing surface that allows for dynamic rendering of graphics and images. Combined...
+- [HTML5 Image Processing Using Canvas](/examples/html5-image-processing/) &mdash; Edit images in the browser with the HTML5 canvas: draw, filter, transform and export, with the code in the page.
 - [Lazy Evaluation in JavaScript](/examples/lazy-evaluation/) &mdash; Lazy evaluation can be a powerful tool for optimizing performance and managing resource-intensive operations in JavaScript.
 - [Optimizing JavaScript Code](/examples/optimizing-code/) &mdash; Run it in the browser and edit it as you read: batch dom manipulations, optimize loops and iterations, defer long-running scripts.
 - [Python in the Browser with Pyodide](/examples/python-in-browser/) &mdash; Pyodide opens up a world of possibilities by bringing Python's capabilities to the browser.
 - [Sorting Arrays in JavaScript](/examples/sorting-arrays-in-javascript/) &mdash; Sorting is the process of arranging elements in a specific order, often numerically or alphabetically, for easier search, retrieval, or analysis. There are three broad...
-- [Testing REST APIs from a Notebook](/examples/api-testing/) &mdash; API Testing JavaScript Notebook JavaScript can be used in Scribbler easily to test REST APIs easily.
+- [Testing REST APIs from a Notebook](/examples/api-testing/) &mdash; API Testing. JavaScript Notebook JavaScript can be used in Scribbler easily to test REST APIs easily.
 - [Top-Level Await](/examples/top-level-await/) &mdash; Experiments Use top-level awaits in Scribbler for ease of using asynchronous programming.
 - [Unit Testing in a Notebook](/examples/unit-testing/) &mdash; Unit Testing Web Apps Scribbler provides a flexible and interactive environment for unit testing web applications.
 - [Using Lodash in the Browser](/examples/lodash/) &mdash; Using Lodash to Simply JS Development Lodash is a popular JavaScript utility library that provides a collection of functions to help developers write concise and efficient...
@@ -110,13 +110,13 @@ Every example below is a real Scribbler notebook. Click one to read what it does
 - [Array.includes() Examples](/examples/arrays-includes-examples/) &mdash; Run it in the browser and edit it as you read: simplified conditional statements, in numberics, no more classics.
 - [Arrow Functions in JavaScript](/examples/arrow-functions/) &mdash; Arrow functions can also be defined without any arguments. The empty parentheses `()` indicate this.
 - [CSS Manipulation from JavaScript](/examples/css-manipulation/) &mdash; CSS Manipulation from JavaScript: open it in Scribbler and run it in your browser, no setup or server.
-- [Destructuring Assignment](/examples/destructuring-assignment/) &mdash; Significantly enhances the readability and efficiency of JavaScript code. Its flexible capabilities for handling arrays and objects make it a valuable tool for any...
+- [Destructuring Assignment](/examples/destructuring-assignment/) &mdash; Significantly enhances the readability and efficiency of. JavaScript code. Its flexible capabilities for handling arrays and objects make it a valuable tool for any...
 - [Dynamic Module Import](/examples/module-dynamic-import/) &mdash; Dynamic Module Import: open it in Scribbler and run it in your browser, no setup or server.
 - [ES6 Modules in a Notebook](/examples/es-6-libraries-in-scribbler/) &mdash; ES6 Modules in a Notebook: open it in Scribbler and run it in your browser, no setup or server.
 - [Fetching Data with fetch()](/examples/fetch-example/) &mdash; Fetching Data with fetch(): open it in Scribbler and run it in your browser, no setup or server.
 - [Finding an Element in an Array](/examples/find-element-in-array-examples/) &mdash; Run it in the browser and edit it as you read: includes(), find(), findindex().
 - [Functions with Default Parameters](/examples/functions-default-parameters/) &mdash; The code demonstrates the use of default parameters in JavaScript functions. Let's break down each example: **Example 1: `greet` function** The `greet` function takes two...
-- [Interactive Maps with Leaflet.js](/examples/leaflet-js-maps-example/) &mdash; Interactive Maps in JavaScript with Leaflet.js Leaflet.js provides a powerful and flexible framework for creating interactive maps on the web.
+- [Interactive Maps with Leaflet.js](/examples/leaflet-js-maps-example/) &mdash; Interactive Maps in. JavaScript with Leaflet.js Leaflet.js provides a powerful and flexible framework for creating interactive maps on the web.
 - [JSON.stringify Examples](/examples/json-stringify-example/) &mdash; Run it in the browser and edit it as you read: nested objects and arrays, filtering and formatting, handling functions.
 - [let and const](/examples/let-and-const/) &mdash; **Explanation:** The `let` keyword ensures that the loop counter `i` is only accessible within the `for` loop's scope. Outside the loop, `i` is not defined.
 - [Maximum in an Array](/examples/maximum-in-array/) &mdash; Run it in the browser and edit it as you read: using array.prototype.reduce(), using a simple loop.

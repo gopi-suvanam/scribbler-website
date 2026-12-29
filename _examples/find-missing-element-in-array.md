@@ -24,4 +24,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Run it in the browser and edit it as you read: using array.prototype.indexof() and loop, using array.prototype.filter() and loop.
+

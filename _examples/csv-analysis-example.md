@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-Analyse a CSV File in JavaScript: open it in Scribbler and run it in your browser, no setup or server.
+

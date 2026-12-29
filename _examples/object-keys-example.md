@@ -26,4 +26,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Run it in the browser and edit it as you read: iteration with for, object transformation, validation and existence checks.
+

@@ -33,7 +33,7 @@
   "title": "Testing REST APIs from a Notebook"
  },
  "html5-image-processing": {
-  "title": "Image Processing with HTML5 Canvas"
+  "description": "Edit images in the browser with the HTML5 canvas: draw, filter, transform and export, with the code in the page."
  },
  "webllm-experiments": {
   "title": "Running LLMs in the Browser with WebLLM"
@@ -132,7 +132,7 @@
   "title": "Using Underscore.js"
  },
  "design-patterns": {
-  "title": "Design Patterns in JavaScript"
+  "description": "Reusable solutions to common JavaScript problems, worked through as runnable examples: module, singleton, observer, factory and the rest."
  },
  "spectral-analysis": {
   "title": "Spectral Analysis"
@@ -255,7 +255,7 @@
   "title": "Web Audio API"
  },
  "image-libraries": {
-  "title": "Image Processing Libraries"
+  "description": "The JavaScript libraries worth knowing for image work in the browser, and what each one is good at."
  },
  "parallel-js-examples": {
   "title": "Parallel Computing with Parallel.js"
@@ -298,5 +298,8 @@
  },
  "array-functions": {
   "title": "Array Functions and Functional Programming"
+ },
+ "genetic-algorithm": {
+  "description": "A genetic algorithm implemented from scratch in JavaScript: selection, crossover and mutation, with a population you can watch evolve."
  }
 }

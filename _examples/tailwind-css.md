@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-Tailwind CSS in a Notebook: open it in Scribbler and run it in your browser, no setup or server.
+
