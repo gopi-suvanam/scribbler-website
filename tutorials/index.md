@@ -3,6 +3,7 @@ title: Scribbler video tutorials
 description: "Short walkthroughs of Scribbler covering the interface, cells, saving and loading notebooks, plotting, loading libraries and embedding a notebook in your own page."
 show_in_menu: true
 layout: page
+last_modified_at: 2026-12-29
 ---
 ## JavaScript Tutorial for Beginners
 Click here: <a href="https://scribbler.live/learn/javascript-tutorial-beginners/" target="_blank">JavaScript Tutoral for Beginners</a>

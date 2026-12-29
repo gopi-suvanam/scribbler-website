@@ -3,6 +3,7 @@ title: JavaScript notebook examples
 description: 129 runnable JavaScript notebooks you can open in the browser, from AI and WebLLM to Black-Scholes pricing, numerical methods and browser APIs.
 layout: page
 show_in_menu: true
+last_modified_at: 2026-12-29
 crumbs:
 - name: Examples
   url: /examples/

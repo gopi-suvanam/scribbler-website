@@ -7,6 +7,7 @@ nav_text: Learn
 layout: page
 redirect_from:
   - /learn.html
+last_modified_at: 2026-12-29
 ---
 
 Two ways to use this page. If you are new to JavaScript, start with the ten-lesson course: each lesson is a notebook you can run and edit as you read. If you already write JavaScript and want to know what the browser can do now, jump to a learning path and work through the articles in order.

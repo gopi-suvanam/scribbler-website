@@ -9,6 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fapp.scribbler
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fapp.scribbler.live%2Fexamples%2FCSV-analysis-example.jsnb"
 source_site: "app.scribbler.live"
 source_path: "CSV-analysis-example.jsnb"
+last_modified_at: 2026-12-29
 related:
 - 10-one-liners
 - array-destructuring

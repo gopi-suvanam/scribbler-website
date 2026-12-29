@@ -9,6 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scri
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FScientific%2520Computation%2FNumerical-Integration.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "Scientific Computation/Numerical-Integration.jsnb"
+last_modified_at: 2026-03-25
 related:
 - agent-based-models
 - alternating-sequence

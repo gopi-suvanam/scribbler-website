@@ -9,6 +9,7 @@ embed: "https://app.scribbler.live/sandbox.html?jsnb=https%3A%2F%2Fexamples.scri
 open_url: "https://app.scribbler.live/?jsnb=https%3A%2F%2Fexamples.scribbler.live%2FXR-ImageProcessing%2FWebXR-Example.jsnb"
 source_site: "examples.scribbler.live"
 source_path: "XR-ImageProcessing/WebXR-Example.jsnb"
+last_modified_at: 2026-03-25
 related:
 - ai-xr-examples
 - svg-vs-canvas

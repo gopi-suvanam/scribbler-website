@@ -12,7 +12,7 @@
 #   --app PATH         clone of github.com/gopi-suvanam/scribbler (its examples/ dir)
 #   --site PATH        the site checkout to write into (default: the repo this script is in)
 #   --overrides PATH   JSON file of hand-written titles/descriptions (default: scripts/example-overrides.json)
-import argparse, hashlib, html, json, os, re, sys, unicodedata
+import argparse, hashlib, html, json, os, re, subprocess, sys, unicodedata
 
 CATEGORY_LABELS = {
     "": "General JavaScript",
@@ -198,6 +198,19 @@ def description_for(a, title, ov):
     return trim(tail.get(a["category"], f"{title}: open it in Scribbler and run it in your browser, no setup or server."))
 
 
+def git_date(repo, rel_path):
+    """Last commit date for a notebook, so the sitemap carries a real lastmod."""
+    try:
+        out = subprocess.run(["git", "-C", repo, "log", "-1", "--format=%cs", "--", rel_path],
+                             capture_output=True, text=True, timeout=20)
+        d = out.stdout.strip()
+        if d:
+            return d
+    except Exception:
+        pass
+    return None
+
+
 def collect(roots):
     found = {}
     for root, host, prefix in roots:
@@ -214,7 +227,8 @@ def collect(roots):
                     continue
                 rel = os.path.relpath(p, root)
                 a.update({"rel": rel, "stem": f[:-5], "category": os.path.dirname(rel),
-                          "raw_url": f"https://{host}/{prefix}{rel}".replace(" ", "%20")})
+                          "raw_url": f"https://{host}/{prefix}{rel}".replace(" ", "%20"),
+                          "repo": root, "git_date": git_date(root, rel)})
                 score = (a["category"] != "", host == "examples.scribbler.live")
                 if a["hash"] not in found or score > found[a["hash"]][0]:
                     found[a["hash"]] = (score, a)
@@ -292,6 +306,7 @@ def main():
               f"open_url: {fm_value(open_url)}",
               f"source_site: {fm_value(a['raw_url'].split('/')[2])}",
               f"source_path: {fm_value(a['rel'])}",
+              f"last_modified_at: {a['git_date'] or __import__('datetime').date.today().isoformat()}",
               "related:"]
         for slug in [x["slug"] for x in same[:3]]:
             fm.append(f"- {slug}")
@@ -310,6 +325,7 @@ def main():
              "title: JavaScript notebook examples",
              f"description: {len(chosen)} runnable JavaScript notebooks you can open in the browser, from AI and WebLLM to Black-Scholes pricing, numerical methods and browser APIs.",
              "layout: page", "show_in_menu: true",
+             f"last_modified_at: {__import__('datetime').date.today().isoformat()}",
              "crumbs:", "- name: Examples", "  url: /examples/", "---", "",
              "Every example below is a real Scribbler notebook. Click one to read what it does, run it in the page, and open it in the editor to change the code. No install, no account.", ""]
     for cat in CATEGORY_ORDER:
