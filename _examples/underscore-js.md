@@ -1,6 +1,6 @@
 ---
 title: "Using Underscore.js"
-description: "Underscore JS Underscore.js is a popular JavaScript library that provides a set of utility functions for working with arrays, collections, objects, and functions. It..."
+description: "Underscore JS. Underscore.js is a popular JavaScript library that provides a set of utility functions for working with arrays, collections, objects, and functions. It..."
 layout: example
 category: "Advanced JavaScript"
 category_slug: "advanced-javascript"

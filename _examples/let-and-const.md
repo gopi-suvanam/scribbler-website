@@ -1,6 +1,6 @@
 ---
 title: "let and const"
-description: "**Explanation:** The `let` keyword ensures that the loop counter `i` is only accessible within the `for` loop's scope. Outside the loop, `i` is not defined."
+description: "Explanation: The keyword ensures that the loop counter is only accessible within the loop's scope. Outside the loop, is not defined."
 layout: example
 category: "JavaScript basics"
 category_slug: "javascript-basics"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#javascript-basics
 ---
 
-This is in contrast to using `var`, which would have created a function-scoped variable.
+**Explanation:** The `let` keyword ensures that the loop counter `i` is only accessible within the `for` loop's scope. Outside the loop, `i` is not defined. This is in contrast to using `var`, which would have created a function-scoped variable.

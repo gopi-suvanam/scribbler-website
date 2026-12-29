@@ -1,6 +1,6 @@
 ---
 title: "Sugarscape Agent-Based Model"
-description: "Sugarscape Modeling. The Sugarscape model is a powerful tool for understanding complex social dynamics through simple rules."
+description: "Sugarscape Modeling The. Sugarscape model is a powerful tool for understanding complex social dynamics through simple rules."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"

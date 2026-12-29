@@ -167,8 +167,16 @@ def title_for(a, ov):
 
 
 def fix_runon(s):
-    """Add the missing period when a heading runs into the sentence after it."""
-    m = re.match(r"^([A-Z][^.:!?]{4,60}?)\s+(?=(?:This|The|It|We|You|A|An|Here|That|These|HTML5|JavaScript)\s)", s)
+    """Add the missing period when a notebook heading runs into the sentence after it."""
+    toks = s.split()
+    if len(toks) > 4:
+        first = re.sub(r"[^a-z0-9]", "", toks[0].lower())
+        if len(first) > 3:
+            for i in range(1, min(4, len(toks))):
+                w = re.sub(r"[^a-z0-9]", "", toks[i].lower())
+                if w and (w == first or w[:6] == first[:6]):
+                    return " ".join(toks[:i]) + ". " + " ".join(toks[i:])
+    m = re.match(r"^([A-Z][^.:!?]{4,60}?)\s+(?=(?:This|The|It|We|You|A|An|Here|That|These|Let's|HTML5|JavaScript)\s)", s)
     if m and 2 <= len(m.group(1).split()) <= 8:
         return m.group(1) + ". " + s[m.end():]
     return s
@@ -290,7 +298,7 @@ def main():
     by_cat = {}
     for a in chosen:
         a["title"] = tidy(title_for(a, overrides.get(a["slug"], {})))
-        a["description"] = tidy(description_for(a, a["title"], overrides.get(a["slug"], {})))
+        a["description"] = tidy(strip_md(description_for(a, a["title"], overrides.get(a["slug"], {}))))
         a["category_label"] = CATEGORY_LABELS.get(a["category"], a["category"])
         by_cat.setdefault(a["category_label"], []).append(a)
     for a in chosen:

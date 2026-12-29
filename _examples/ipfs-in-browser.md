@@ -1,6 +1,6 @@
 ---
 title: "IPFS in the Browser"
-description: "IPFS in Browser IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It provides..."
+description: "IPFS in Browser. IPFS (InterPlanetary File System) is a decentralized and distributed protocol designed for storing and sharing files in a peer-to-peer network. It..."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"

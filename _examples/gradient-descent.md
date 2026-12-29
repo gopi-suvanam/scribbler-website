@@ -1,6 +1,6 @@
 ---
-title: "Gradient Descent in JavaScript"
-description: "Gradient Descent for Minimizing a Generic Function (Two Variables) - We define a `gradientDescent2D` function that takes a generic function `f(x, y)` as input and performs..."
+title: "Gradient Descent for Minimizing a Generic Function (Two Variables)"
+description: "Gradient descent on a two-variable function, with the path to the minimum plotted as it walks there."
 layout: example
 category: "General JavaScript"
 category_slug: "general-javascript"
@@ -22,4 +22,4 @@ crumbs:
   url: /examples/#general-javascript
 ---
 
-- The `exampleFunction` represents the function _f(x, y)_ that we want to minimize (e.g., _f(x, y) = (x-3)^2 + (y-5)^2_ for a simple quadratic function). - Inside the loop, the gradients ∂f/∂x and ∂f/∂y are calculated using finite differences. - The parameters _x_ and _y_ are updated using the gradient descent update rule. - Convergence is checked based on the magnitude of the gradient. - The process continues until convergence or a maximum number of iterations is reached
+Gradient Descent for Minimizing a Generic Function (Two Variables) - We define a `gradientDescent2D` function that takes a generic function `f(x, y)` as input and performs gradient descent to minimize it. - The `exampleFunction` represents the function _f(x, y)_ that we want to minimize (e.g., _f(x, y) = (x-3)^2 + (y-5)^2_ for a simple quadratic function). - Inside the loop, the gradients ∂f/∂x and ∂f/∂y are calculated using finite differences. - The parameters _x_ and _y_ are updated using the gradient descent update rule. - Convergence is checked based on the magnitude of the gradient. - The process continues until convergence or a maximum number of iterations is reached

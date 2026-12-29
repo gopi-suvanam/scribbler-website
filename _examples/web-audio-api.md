@@ -1,6 +1,6 @@
 ---
-title: "Web Audio API"
-description: "For Interactive Sound Applications in. JavaScript The Web Audio API represents a groundbreaking technology that empowers developers to push the boundaries of creativity in..."
+title: "Web Audio API for Interactive Sound Applications in JavaScript"
+description: "Build sound into a page with the Web Audio API: oscillators, envelopes, effects and real-time synthesis."
 layout: example
 category: "Libraries and APIs"
 category_slug: "libraries-and-apis"

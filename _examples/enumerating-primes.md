@@ -1,6 +1,6 @@
 ---
 title: "Enumerating Primes"
-description: "Enumerating Prime Numbers Enumerating prime numbers, which means listing or finding all prime numbers within a certain range or up to a specific limit, is useful for..."
+description: "Enumerating Prime Numbers. Enumerating prime numbers, which means listing or finding all prime numbers within a certain range or up to a specific limit, is useful for..."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"

@@ -1,6 +1,6 @@
 ---
 title: "Scientific Computation"
-description: "Linear Equation Solver Solving the system of equations: 2x + 3y = 8 x - y = -1 Solve"
+description: "A tour of the numerical work a browser can do: solving linear systems, root finding, integration and matrix operations, all in JavaScript."
 layout: example
 category: "Scientific computing"
 category_slug: "scientific-computing"
@@ -27,5 +27,7 @@ crumbs:
 - name: "Scientific computing"
   url: /examples/#scientific-computing
 ---
+
+Linear Equation Solver Solving the system of equations: 2x + 3y = 8 x - y = -1 Solve
 
 Engineering Deisgn: Truss As an exercise implement the truss code here Check for details: Truss Structure Design Tool
